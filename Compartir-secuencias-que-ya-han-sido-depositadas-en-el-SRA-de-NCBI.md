@@ -1,27 +1,26 @@
-# Sharing data that has already been uploaded to NCBI's SRA
 <br />
 
-Once data is archived, NCBI's SRA creates a summary metadata table of the sample metadata (e.g., the sample's geographic location and sample type) and technical metadata (e.g., the sequencer used) for all samples in that BioProject or BioSample. As there are no standard nomenclatures for many of these fields, integrating metadata from different projects is difficult. For example, the word amplicon can be written as *amplicon*, *Amplicon* or *AMPLICON*, and this creates a problem when combining  several projects where the meaning of these values is identical, but they are named differently, hindering the large scale analysis of genetic data.
+Una vez que los datos han sido depositados, el SRA de NCBI crea una tabla resumen de los metadatos de la muestras (por ejemplo la localización geográfica de la muestra y el tipo de muestra) y los metadatos técnicos (por ejemplo el secuenciador utilizado) de todas las muestras incluídas en un BioProject o BioSample. Como no hay nomenclaturas estándar para muchos de los tipos de metadatos, integrar los metadatos de varios proyectos para análisis a gran escala se dificulta. Por ejemplo, la palabra amplicón puede escribirse: *amplicón*, *Amplicón* o *AMPLICÓN*, y aunque el significa es el mismo para ojos humanos, los programas computacionales los interpretan como valores diferentes.
 
-For the Datathon, we have created a custom table with fixed nomenclatures for categories that are essential for large-scale analysis. Following this standard nomenclature facilitates the sharing and combining of data by researchers. *This tutorial will guide users on how to access and transform existing NCBI SRA metadata tables to this standard nomenclature.
+Para el Datatón hemos creado una tabla personalizada que tiene una nomenclatura fija para las categorías que son esenciales en análisis a gran escala. Mantener esta nomenclatura estandar facilita que los investigadores compartan y combinen sus secuencias. *Este tutorial guiará a los usuarios en cómo accesar, y cómo transformar las tablas de medatadatos provenientes del Sequence Read Archive (SRA) a la nomenclatura estándar propuesta.
 <br />
 <br />
-<br />
-
->## Table of contents
 <br />
 
-1. [Accessing the metadata associated to a BioProject](#accessing)
-	1. [By searching the accession code](#searching)
-	2. [By tracking it in "my submissions"](#tracking)
-2. [Downloading the summary table of a BioProject or a BioSample](#summary)
-3. [Transfering metadata to the Datathon's customized table](#transfering)
-	1. [Opening NCBI's summary table](#opening)
-	2. [Filling in the customized table](#filling)
+>## Tabla de contenidos
+<br />
+
+1. [Accesar los metadatos asociados a un BioProject](#accessing)
+	1. [A partir de un código de acceso conocido](#searching)
+	2. [Buscando el código de acceso en "my submissions"](#tracking)
+2. [Descargar la tabla resumen de un BioProject o un BioSample](#summary)
+3. [Transferir los metadatos a la tabla personalizada del Datatón](#transfering)
+	1. [Abrir correctamente la tabla resumen de NCBI](#opening)
+	2. [Completar la tabla personalizada](#filling)
 <br />
 <br />
   
->## Accessing the metadata associated to a BioProject <a name="accessing"></a>
+>## Accesar los metadatos asociados a un BioProject <a name="accessing"></a>
 <br />
 
 To access the genetic data of either an entire **BioProject** or a specific **BioSample within a BioProject**, one must access the BioProject containing the data first. From the BioProject, one can choose to access all the **Experiments** of either the BioProject or the BioSample, this will be further explained below ([**jump to downloading the summary table**](#summary)).
