@@ -10,7 +10,7 @@ Para el Datatón hemos creado una tabla personalizada que tiene una nomenclatura
 >## Tabla de contenidos
 <br />
 
-1. [Accesar los metadatos asociados a un BioProject](#accessing)
+1. [Acceder los metadatos asociados a un BioProject](#accessing)
 	1. [A partir de un código de acceso conocido](#searching)
 	2. [Buscando el código de acceso en "my submissions"](#tracking)
 2. [Descargar la tabla resumen de un BioProject o un BioSample](#summary)
@@ -20,121 +20,120 @@ Para el Datatón hemos creado una tabla personalizada que tiene una nomenclatura
 <br />
 <br />
   
->## Accesar los metadatos asociados a un BioProject <a name="accessing"></a>
+>## Acceder los metadatos asociados a un BioProject <a name="accessing"></a>
 <br />
 
-To access the genetic data of either an entire **BioProject** or a specific **BioSample within a BioProject**, one must access the BioProject containing the data first. From the BioProject, one can choose to access all the **Experiments** of either the BioProject or the BioSample, this will be further explained below ([**jump to downloading the summary table**](#summary)).
+Para acceder a las secuencias de ya sea un BioProject completo o un BioSample específico dentro de un BioProject, siempre es necesario accede primero al BioProject. Desde el BioProject se puede escoger si se accesan todos los **Experiments** de, ya sea, el *BioProject* o el *BioSample*. Esto se explicará con más detenimiento luego. Ir a ([**descargar la tabla resumen**](#summary)).
 
-Accessing the data associated to a **BioProject** can be achieved in two ways: 1) if you [**remember the accession code**](#searching) and 2) if you [**don't remember it**](#tracking). Please select the option that better suits your case. 
+Acceder a las secuencias asociadas a un *BioProject* puede realizarse de dos maneras: 1) si [**recuerda el código de acceso**](#searching) y 2) si [**no recuerda el código de acceso**](#tracking). Por favor seleccione la opción que representa su caso. 
 <br />
 <br />
 
->### By searching the accession code <a name="searching"></a>
+>### A partir de un código de acceso conocido <a name="searching"></a>
 <br />
 
-To find the public display of the genetic data of your **BioProject** follow the next steps:
+Para encontrar la información de acceso público de las secuencias de su *BioProject* siga estos pasos:
 <br />
 <br />
 
 ____
-1. [**Access NCBI's homepage**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/) and write the **accession code** of the BioProject **(PRJNA#)** you are looking for.
+1. [**Acceda a la página de inicio de NCBI**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/) y escriba el **código de acceso** del *BioProject* **(PRJNA#)** que está buscando.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/search-accession.png">
 <br />
 <br />
 
 ____
-2. Click on the correct BioProject in the displayed list.
+2. De la lista que aparece, haga click en el *BioProject* correspondiente.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/select-bioproject.png">
 <br />
 <br />
 
 ____
-3. The BioProject's public information will be displayed. To find the genetic information related to the BioProject click the ***number on the right of the SRA Experiments*** 
+3. La información de acceso público del *BioProject* aparecerá. Para encontrar la información asociada a las secuencias del *BioProject*, haga click en el ***número a la derecha de los SRA Experiments***. 
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/bioproject-public.png" width=80% height=80%>
 <br />
 <br />
 
-Jump to [**Downloading the BioProject's summary table**](#summary).
+Continue a la sección [**Descargar la tabla resumen de un BioProject o un *BioSample**](#summary).
 <br />
 <br />
 
->### By tracking it in "my submissions" <a name="tracking"></a>
+>### Buscando el código de acceso en *my submissions* <a name="tracking"></a>
 <br />
 
-To find the public display of the genetic data of your **BioProject** follow the next steps:
+Para encontrar la información de acceso público de las secuencias de su *BioProject* siga estos pasos:
 <br />
-<br />
-
-____
-1. While being logged in, go to [**NCBI's homepage**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/).
 <br />
 
 ____
-2. Click ***Submit***
+1. Luego de haber iniciado sesión en el portal de NCBI, vaya a la [**página de inicio**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/).
+<br />
+
+____
+2. Haga click en ***Submit***
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/home-submit.png">
 <br />
 <br />
 
 ____
-3. At the Submission Portal click on ***My submissions***.
+3. En el *Submission Portal* haga click en ***My submissions***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/portal-submissions.png">
 <br />
 <br />
 
 ____
-4. Find the submission with the title corresponding to the BioProject you are looking for and click the accession code **(PRJNA#)**.
+4. Encuentre el título que corresponde al *BioProject* de su interés y haga click en el código de acceso **(PRJNA#)**.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/my-submissions.png" width=90% height=90%>
 <br />
 <br />
 
 ____
-5. The BioProject public information will be displayed. To find the genetic information related to the BioProject click the ***number on the right of the SRA Experiments***
+5. La información de acceso público del *BioProject* aparecerá. Para encontrar la información asociada a las secuencias del *BioProject*, haga click en el ***número a la derecha de los SRA Experiments***. 
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/bioproject-public.png" width=80% height=80%>
 <br />
 <br />
 
-Jump to [**Downloading the BioProject's summary table**](#summary)
+Continue a la sección [**Descargar la tabla resumen de un BioProject o un BioSample**](#summary).
 <br />
 <br />
 <br />
 
->## Downloading the summary table of a BioProject or a BioSample <a name="summary"></a>
+>## Descargar la tabla resumen de un BioProject o un BioSample <a name="summary"></a>
 <br />
 
-Follow these steps to access and download the summary table of the attribute and metadata information of all the genetic data included in a BioProject or BioSample.
+Siga los siguientes pasos para acceder y descargar la tabla resumen de los atributos y metadatos de las secuencas incluídas en un *BioProject* o *BioSample*.
 <br />
 <br />
 ____
-1. Click at the name of any of the **Experiments** displayed after having accessed the **SRA Experiments** in the previous section.
+1. Haga click en el nombre de cualquiera de los **Experiments** que se muestran luego de haber accedido a los **SRA Experiments** en la sección anterior.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/click-experiment.png">
 <br />
 <br />
 
 ____
-2. At the public display of the **Experiment** click ***All Runs*** for either the **BioProject** or the **BioSample** you are interested in. If you select the Runs of the BiopProject or BioSample, the summary table will include the information of the selected experiment as well as any other experiments included in the same BioProject or BioSample.
+2. En la información de acceso público del *Experiment* haga click en ***All Runs*** para, ya sea, el *BioProject* o el *BioSample* de su interés. Aún si selecciona un *Run* específico del BiopProject o BioSample, la tabla resumen incluirá la información tanto del *Experiment* seleccionado como de todos los otros *Experiments* incluídos en el mismo *BioProject* o *BioSample*.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/all-runs.png" width=80% height=80%>
 <br />
 <br />
 
 ____
-3. To download all the runs contained in the BioProject or BioSample, click on ***Metadata*** 
-at the the **Total** option.
+3. Para descargar todos los *Runs* incluídos en un *BioProject* o *BioSample*, haga click en ***Metadata*** en la opción ***Total***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/download-all-metadata.png" width=90% height=90%>
 <br />
 <br />
 
 ____
-Alternatively you can download specific **Runs** by checking on the boxes corresponding to the runs you want to download, and clicking on ***Metadata*** at the the **Selected** option.
+Alternativamente puede descargar *Runs* específicos al seleccionar las casillas correspondientes a los *Runs* de su interés y haciendo click en ***Metadata*** en la opción **Selected**.
 <br />
 <br />
 
@@ -143,10 +142,11 @@ Alternatively you can download specific **Runs** by checking on the boxes corres
 <br />
 <br />
 
->## Transfering metadata to the Datathon's customized table <a name="transfering"></a>
+>## Transferir los metadatos a la tabla personalizada del Datatón <a name="transfering"></a>
 <br />
 
-After having download NCBI's summary table, it must be opened with [specific settings](#summary) to display it's information correctly. After having opened it, some of it's data needs to be [transfered to a customized table](#filling) created for the Datathon, to ensure that all shared data has a consistent format. 
+Luego de haber descargado la tabla resumen de NCBI, debe abrirla utilizando [ajustes específicos](#summary), de forma que la información se muestre correctamente. Luego de haberlo abierto, 
+After having opened it, some of it's data needs to be [transfered to a customized table](#filling) created for the Datathon, to ensure that all shared data has a consistent format. 
 
 <br />
 
