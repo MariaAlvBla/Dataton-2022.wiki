@@ -1,37 +1,39 @@
-# Datathon: a data archiving for equitability in microbial ecology #
+# Datatón: un evento dedicado al archivado y reanálisis de datos de microbiotas #
 <br />
 
-A Datathon is an event focused on the collection and archiving of 16S rRNA gene amplicon sequencing. 
-
-<br />
-
-Its purpose is: 
-<br />
-
-1. Facilitating the proper deposition and archiving of 16S rRNA gene amplicon data and metadata in the National Center for Biotechnology Information (NCBI)'s Sequence Read Archives (SRA)
-
-2. The generation of local microbiome databases for local and global reuse 
+El Datatón es un evento centrado en la recolección y el archivado de secuencias del gen 16S rRNA. 
 
 <br />
 
-To facilitate the sharing of data we have created two tutorials: 
+Su propósito es: 
 <br />
 
-* [To generate compatible metadata tables, when sequence data has already been archived in NCBI but will be included in the local database](https://github.com/MariaAlvBla/NCBI-Tutorial/wiki/Sharing-data-that-has-already-been-uploaded-to-NCBI's-SRA).
+1. Facilitar la adecuada deposición y almacenamiento de datos y metadatos de secuenciación masiva del
+gen 16S rRNA en el "Sequence Read Archives (SRA)" del National Center for Biotechnology Information (NCBI).
 
-* [To submit sequence data to the NCBI Portal](https://github.com/MariaAlvBla/NCBI-Tutorial/wiki/Submitting-16S-rRNA-gene-sequence-data-to-NCBI's-Sequence-Read-Archives) 
-
-<br />
-
-**Authors:** María José Álvarez Blanco & Stephanie Jurburg
+2. La creación de bases de datos locales de microbiotas para su reuso a escala global. 
 
 <br />
 
-*Contact the MICODA Team:* <contact.micoda@gmail.com>
+Para facilitar el intercambio de datos, hemos creado dos tutoriales: 
+<br />
+
+* [Cómo depositar secuencias al Portal de NCBI](https://github.com/MariaAlvBla/NCBI-Tutorial/wiki/Sharing-data-that-has-already-been-uploaded-to-NCBI's-SRA).
+
+* [Cómo generar tablas de metadatos compatibles, cuando las secuencias ya han sido sido depositadas en el portal de NCBI,
+pero que se van a incluí en la base de datos local](https://github.com/MariaAlvBla/NCBI-Tutorial/wiki/Submitting-16S-rRNA-gene-sequence-data-to-NCBI's-Sequence-Read-Archives) 
 
 <br />
 
-## Associated institutions: ##
+**Autores:** María José Álvarez Blanco & Stephanie Jurburg
+
+<br />
+
+*Contacto del proyecto MICODA:* <contact.micoda@gmail.com>
+
+<br />
+
+## Instituciones asociadas: ##
 
 <br />
 
