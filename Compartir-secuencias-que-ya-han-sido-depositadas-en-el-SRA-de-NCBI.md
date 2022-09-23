@@ -1,8 +1,8 @@
 <br />
 
-Una vez que los datos han sido depositados, el SRA de NCBI crea una tabla resumen de los metadatos de la muestras (por ejemplo la localización geográfica de la muestra y el tipo de muestra) y los metadatos técnicos (por ejemplo el secuenciador utilizado) de todas las muestras incluídas en un BioProject o BioSample. Como no hay nomenclaturas estándar para muchos de los tipos de metadatos, integrar los metadatos de varios proyectos para análisis a gran escala se dificulta. Por ejemplo, la palabra amplicón puede escribirse: *amplicón*, *Amplicón* o *AMPLICÓN*, y aunque el significado es el mismo para ojos humanos, los programas computacionales los interpretan como valores diferentes.
+Una vez que los datos han sido depositados, el SRA de NCBI crea una tabla resumen de los metadatos de la muestras (por ejemplo la localización geográfica de la muestra y el tipo de muestra) y los metadatos técnicos (por ejemplo el secuenciador utilizado) de todas las muestras incluídas en un *BioProject* o *BioSample*. Como no hay nomenclaturas estándar para muchos de los tipos de metadatos, integrar los metadatos de varios proyectos para análisis a gran escala se dificulta. Por ejemplo, la palabra amplicón puede escribirse: *amplicón*, *Amplicón* o *AMPLICÓN*, y aunque el significado es el mismo para ojos humanos, los programas computacionales los interpretan como valores diferentes.
 
-Para el Datatón hemos creado una tabla personalizada que tiene una nomenclatura fija para las categorías que son esenciales en análisis a gran escala. Mantener esta nomenclatura estandar facilita que los investigadores compartan y combinen sus secuencias. *Este tutorial guiará a los usuarios en cómo accesar, y cómo transformar las tablas de medatadatos provenientes del Sequence Read Archive (SRA) a la nomenclatura estándar propuesta.
+Para el Datatón hemos creado una tabla personalizada que tiene una nomenclatura fija para las categorías que son esenciales en análisis a gran escala. Mantener esta nomenclatura estandar facilita que los investigadores compartan y combinen sus secuencias. *Este tutorial guiará a los usuarios en cómo accesar, y cómo transformar las tablas de medatadatos provenientes del *Sequence Read Archive (SRA)* a la nomenclatura estándar propuesta.
 <br />
 <br />
 <br />
@@ -23,9 +23,9 @@ Para el Datatón hemos creado una tabla personalizada que tiene una nomenclatura
 >## Acceder los metadatos asociados a un BioProject <a name="accessing"></a>
 <br />
 
-Para acceder a las secuencias de ya sea un BioProject completo o un BioSample específico dentro de un BioProject, siempre es necesario accede primero al BioProject. Desde el BioProject se puede escoger si se accesan todos los **Experiments** de, ya sea, el *BioProject* o el *BioSample*. Esto se explicará con más detenimiento luego. Ir a ([**descargar la tabla resumen**](#summary)).
+Para acceder a las secuencias de, ya sea, un *BioProject* completo o un *BioSample* específico dentro de un *BioProject*, siempre es necesario accede primero al *BioProject*. Desde el *BioProject* se puede escoger si se accesan todos los **Experiments** de, ya sea, el *BioProject* o el *BioSample*. Esto se explicará con más detenimiento luego. Ir a ([**descargar la tabla resumen**](#summary)).
 
-Acceder a las secuencias asociadas a un *BioProject* puede realizarse de dos maneras: 1) si [**recuerda el código de acceso**](#searching) y 2) si [**no recuerda el código de acceso**](#tracking). Por favor seleccione la opción que representa su caso. 
+Acceder las secuencias asociadas a un *BioProject* puede realizarse de dos maneras: 1) [**si recuerda el código de acceso**](#searching) y 2) [**si no recuerda el código de acceso**](#tracking). Por favor seleccione la opción que mejor aplique a usted. 
 <br />
 <br />
 
@@ -44,7 +44,7 @@ ____
 <br />
 
 ____
-2. De la lista que aparece, haga click en el *BioProject* correspondiente.
+2. De la lista que aparece, haga click en el *BioProject* de su interés.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/select-bioproject.png">
 <br />
@@ -80,7 +80,7 @@ ____
 <br />
 
 ____
-3. En el *Submission Portal* haga click en ***My submissions***.
+3. En el *Submission Portal*, haga click en ***My submissions***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/portal-submissions.png">
 <br />
@@ -108,11 +108,11 @@ Continue a la sección [**Descargar la tabla resumen de un BioProject o un BioSa
 >## Descargar la tabla resumen de un BioProject o un BioSample <a name="summary"></a>
 <br />
 
-Siga los siguientes pasos para acceder y descargar la tabla resumen de los atributos y metadatos de las secuencas incluídas en un *BioProject* o *BioSample*.
+Siga estos pasos para acceder y descargar la tabla resumen de los atributos y metadatos de las secuencias de un *BioProject* o *BioSample*.
 <br />
 <br />
 ____
-1. Haga click en el nombre de cualquiera de los **Experiments** que se muestran luego de haber accedido a los **SRA Experiments** en la sección anterior.
+1. Haga click en el nombre de cualquiera de los **Experiments** que se muestran, luego de haber accedido a los **SRA Experiments** en la sección anterior.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/click-experiment.png">
 <br />
@@ -145,7 +145,7 @@ Alternativamente puede descargar *Runs* específicos al seleccionar las casillas
 >## Transferir los metadatos a la tabla personalizada del Datatón <a name="transfering"></a>
 <br />
 
-Luego de haber descargado la tabla resumen de NCBI, debe abrirla utilizando [ajustes específicos](#opening), de forma que la información se muestre correctamente. Luego de haberlo abierto, una parte de los datos debe ser [transferido a una tabla personalizada](#filling) que ha sido creada para el Datatón. The esta forma nos aseguramos de que todos los datos que se compartan tienen un formato consistente. 
+Luego de haber descargado la tabla resumen de NCBI, debe abrirla utilizando [ajustes específicos](#opening), de forma que la información se muestre correctamente. Luego de haberlo abierto, una parte de los datos deben ser [transferidos a una tabla personalizada](#filling) que ha sido creada para el Datatón. The esta forma nos aseguramos de que todos los datos que se compartan tienen un formato consistente. 
 
 <br />
 
@@ -154,9 +154,9 @@ Luego de haber descargado la tabla resumen de NCBI, debe abrirla utilizando [aju
 
 Si siguió los pasos de la [sección anterior](#summary), ahora debería tener un archivo de texto (.txt) llamado **SraRunTable**. En vez de abrirlo con un procesador de texto, ábralo con un programa como **Open Office Calc**, o **Excel**.
 
-Si utiliza **Open Office Calc** necesitará revisar laas especificaciones de separación (o **Separator Options**) para evitar que los valores de las columnas se desacomoden.
+Si utiliza **Open Office Calc** necesitará revisar las especificaciones de separación (o **Separator Options**) para evitar que los valores de las columnas se desacomoden.
 
-En la siguiente imagen las especificaciones están incorrectas, y las palabras de columnas con valores con espacios han sido separadas en varias columnas. Por ejemplo, en vez de decir *University of Copenhagen* en una sola celda, este nombre está dividido en tres columnas diferentes:
+En la siguiente imagen las especificaciones están incorrectas, y columnas con valores que tiene espacios han sido separadas en varias columnas. Por ejemplo, en vez de decir *University of Copenhagen* en una sola celda, este nombre está dividido en tres columnas diferentes:
 <br />
 <br />
 
@@ -182,5 +182,5 @@ Ahora puede descargar y abir la siguiente tabla personalizada:
 [**Metadata_table_Datathon.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
 
 <br />
-Esta tabla incluye los nombres de las columnas de interés provenientes de la tabla resumen de NCBI. Por favor transfiera la información de solamente las columnas que aparecen en la tabla personalizada; y contacte al equipo de MICODA si desea añadir columnas extra a la tabla. Antes de añadir los datos, por favor asegurese de haber leído cuidadosamente las instrucciones incluídas en la tabla; y tome en cuenta que algunas de las columnas tienen menús desplegables.
+Esta tabla incluye los nombres de las columnas de interés que corresponden a columnas en la tabla resumen de NCBI. Por favor transfiera la información de solamente las columnas que aparecen en la tabla personalizada; y contacte al equipo de MICODA si desea añadir columnas extra a la tabla. Antes de añadir los datos, por favor asegurese de haber leído cuidadosamente las instrucciones incluídas en la tabla; y tome en cuenta que algunas de las columnas tienen menús desplegables o requieren un formato específico.
 
