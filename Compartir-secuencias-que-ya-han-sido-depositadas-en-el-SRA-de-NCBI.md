@@ -145,19 +145,18 @@ Alternativamente puede descargar *Runs* específicos al seleccionar las casillas
 >## Transferir los metadatos a la tabla personalizada del Datatón <a name="transfering"></a>
 <br />
 
-Luego de haber descargado la tabla resumen de NCBI, debe abrirla utilizando [ajustes específicos](#summary), de forma que la información se muestre correctamente. Luego de haberlo abierto, 
-After having opened it, some of it's data needs to be [transfered to a customized table](#filling) created for the Datathon, to ensure that all shared data has a consistent format. 
+Luego de haber descargado la tabla resumen de NCBI, debe abrirla utilizando [ajustes específicos](#opening), de forma que la información se muestre correctamente. Luego de haberlo abierto, una parte de los datos debe ser [transferido a una tabla personalizada](#filling) que ha sido creada para el Datatón. The esta forma nos aseguramos de que todos los datos que se compartan tienen un formato consistente. 
 
 <br />
 
->### Opening NCBI's summary table <a name="opening">
+>### Abrir correctamente la tabla resumen de NCBI <a name="opening">
 <br />
 
-If you followed the steps in the [previous section](#summary), you will now have a text file (.txt) with the name **SraRunTable**. Instead of opening it with a text procesor, open it with software such as  **Open Office Calc**, or **Excel**.
+Si siguió los pasos de la [sección anterior](#summary), ahora debería tener un archivo de texto (.txt) llamado **SraRunTable**. En vez de abrirlo con un procesador de texto, ábralo con un programa como **Open Office Calc**, o **Excel**.
 
-When using **Open Office Calc** you need to check the settings of the **Separator Options** to avoid the shifting of the column's values.
+Si utiliza **Open Office Calc** necesitará revisar laas especificaciones de separación (o **Separator Options**) para evitar que los valores de las columnas se desacomoden.
 
-In the following picture the settings are wrong and the columns that had values with spaces on them have been separated and shifted to the right. Instead of *University of Copenhagen* in one cell it has been splitted between three columns:
+En la siguiente imagen las especificaciones están incorrectas, y las palabras de columnas con valores con espacios han sido separadas en varias columnas. Por ejemplo, en vez de decir *University of Copenhagen* en una sola celda, este nombre está dividido en tres columnas diferentes:
 <br />
 <br />
 
@@ -165,7 +164,7 @@ In the following picture the settings are wrong and the columns that had values 
 <br />
 <br />
 
-After you corrected the separation options, which will depend on the import's lenguage, the columns with values that had spaces on them shouldn't be separated anymore. In our example, now the university's full name is in one cell.
+Si en cambio, selecciona las opciones de separación correctas, que dependerá del lenguaje en que importó el documento, las columnas que tienen valores con espacios ya no deberían aparecer separadas. En nuestro ejemplo, ahora el nombre de la universidad aparece en una sóla celda.
 <br />
 <br />
 
@@ -173,9 +172,9 @@ After you corrected the separation options, which will depend on the import's le
 <br />
 <br />
 
->### Filling in the customized table <a name="filling"></a>
+>### Completar la tabla personalizada <a name="filling"></a>
 <br />
-Now you can download and open the following custom table:
+Ahora puede descargar y abir la siguiente tabla personalizada:
 
 <br />
 <br />
@@ -183,4 +182,5 @@ Now you can download and open the following custom table:
 [**Metadata_table_Datathon.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
 
 <br />
-This table includes the names of selected columns from NCBI's summary table. Please transfer only the information from these selected columns; and contact the MICODA team if you would like to add more columns to the file. Makes sure you have carefully read the instructions provided in the table before filling in the data, and keep in mind that some of the columns have drop-down menus.
+Esta tabla incluye los nombres de las columnas de interés provenientes de la tabla resumen de NCBI. Por favor transfiera la información de solamente las columnas que aparecen en la tabla personalizada; y contacte al equipo de MICODA si desea añadir columnas extra a la tabla. Antes de añadir los datos, por favor asegurese de haber leído cuidadosamente las instrucciones incluídas en la tabla; y tome en cuenta que algunas de las columnas tienen menús desplegables.
+
