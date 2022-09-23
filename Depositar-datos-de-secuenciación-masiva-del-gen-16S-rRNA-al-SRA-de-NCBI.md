@@ -100,50 +100,50 @@ ____
 >### Aspectos a considerar antes de depositar secuencias <a name="aspects"></a>
 <br />
 
-- If the data comes from a human study, donor consent is usually necessary.
+- Si las secuencias provienen de un estudio en humanos, el consentimiento del donador es usualmente necesario.
 
-- Each upload must be kept under 5 TB, if you have more, split the upload across multiple submissions.
+- Cada depósito debe ser menor a 5 TB, si es más, debe hacer varios depósitos separados.
 
-- Submissions can be linked to the same BioProject to ensure all data are searchable with a single accession code.
+- Varios depósitos pueden estar ligados al mismo *BioProject*, por lo tanto, todas las secuencias de estos depósitos pueden ser accesados a través del código del *BioProject*.
 
-- Every fastq file should be less than 100 GB in size. If compressed files are larger than 100 GB, please split them before submission.
-
-<br />
-
-
->### Submitting data <a name="steps"></a>
-<br />
-This process requires several steps. To save your progress, click ***Continue***. You can review or make changes to your previous steps during submission by clicking on the preceding tabs.  
-
-At any point after having saved your progress, you can leave NCBI and [continue the process of submission later](#unfinished). If, however, you click the ***Submit*** button at the [last step](#review), [making changes will require additional steps](#changing). 
-
-You may get *Error* or *Warning* messages when saving your progress. Error messages describe the Error and suggest a solution that must be corrected before you can move to the next step of your submission. On the other hand, the Warning messages attempt to prevent you from making a possible mistake and do not block you from continuing your submission. 
+- Cada archivo fastq debería tener un tamaño menor a 100 GB. Si aún los archivos comprimidos son más grandes de 100 GB, por favor divídalos antes de depositarlos.
 
 <br />
 
 
->#### Step 1. Submitter <a name="submitter"></a>
+>### Depositar las secuencias <a name="steps"></a>
+<br />
+Este proceso se lleva a cabo en varios pasos separados. Para guardar su progreso luego de completar cada paso, haga click en ***Continue***. Puede revisar o hacer cambios a los pasos previos haciendo click en las pestañas correspondientes.
+
+En cualquier momento, luego de haber guardado su progreso, puede salir del portal de NCBI y [continuar el depósito luego](#unfinished). Si, sin embargo, hace click en el botón de ***Submit*** en el [último paso](#review), [hacer nuevos cambios va a requerir pasos adicionales](#changing). 
+
+Puede se que en momentos en que está guardando su progreso le aparezcan mensake de error (*Error*) o de advertencia (*Warning*). Los mensajes de error describen el error que ha ocurrido y sugieren una solución. El error debe corregirse para poder continuar con el siguiente paso. Por otra parte, los mensajes de precaución previenen posibles errores, pero no deben ser corregidos necesariamente para continuar con los siguientes pasos. 
+
+<br />
+
+
+>#### Paso 1. *Submitter* <a name="submitter"></a>
 
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/submitter.png" width=90% height=90%>
 <br />
 <br />
 
-Here, the data archiver will be asked to include professional information. We recommend using you institutional **e-mail** and writing the information of the **institution** you work for.
+Aquí, la persona que está depositando los datos debe incluír su información profesional. Recomendamos que use su **e-mail** institucional y que escriba la información de la **institution** para la que usted trabaja.
 
 <br />
 
 
->#### Step 2. General Information <a name="general"></a>
+>#### Paso 2. *General Information* <a name="general"></a>
 
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/general-info.png" width=80% height=80%>
 <br />
 <br />
 
-The **BioProject** represents the research project from which the dataset originated. The information supplied in the **Biosample** provides context to your experimental data. Every metagenome, time point, tissue type, or treatment type must have its own Biosample; but biological and technical replicates are not unique BioSamples. _If the data you will submit is not linked to any previously submitted data, select **No** for the BioProject and BioSample categories in this step. 
+El **BioProject** representa el proyecto de investigación del cual se originan las secuencias. La información que se incluye en el **Biosample** provee contexto experimental a las secuencias. Cada metagenoma, tipo de tejido, o tratamiento debe tener su propio *Biosample*; pero las réplicas biológicas y técnicas no son consideradas *BioSamples* únicos. Si las secuencias que va a depositar no están ligadas a ningún depósito previo, seleccione **No** en las categorias del *BioProject* y *BioSample* en este paso. 
 
-*Note: most often, each sample will also be its own BioSample. If unsure, it is best to have each sample be a separate BioSample.*
+*Nota: usualmente cada muestra va a tener su propio *BioSample*. Si no está seguro, es mejor que cada muestra tenga un BioSample separado.*
 
 <br />
 
@@ -151,7 +151,7 @@ The **BioProject** represents the research project from which the dataset origin
 <br />
 <br />
 
-Depending on your answers at this step, the next steps would follow one of these pathways:
+Dependiendo de sus respuestas en este paso, los siguientes pasos van a seguir uno de estos caminos:
 
 <br />
 
@@ -159,26 +159,27 @@ Depending on your answers at this step, the next steps would follow one of these
 <br />
 <br />
 
-The default **release date** is **Release immediately following processing**, but you can select a specific date for releasing your data. If you don’t know the exact data you can change it even after having finished the submission by clicking on the [***Manage tab*** at the Submission Portal](#changing).
+La fecha de lanzamiento (**release date**) por defecto es inmediatamente luego del procesamiento de las muestras (**Release immediately following processing**), pero puede seleccionar un fecha específica para publicar los datos. Si no sabe la fecha exacta puede cambiarla, aún luego de haber terminado el proceso de depósito, haciendo click en la pestaña [***Manage tab*** en el *Submission Portal*](#changing).
 <br />
 <br />
 
->#### Step 3. Project (BioProject) information<a name="bioproject"></a>
+>#### Paso 3. *Project (BioProject) information*<a name="bioproject"></a>
 <br />
 
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/bioproject-info.png" width=80% height=80%>
 <br />
 <br />
 
-In the **Public description** provide information that best describes your research, which will become the description of your BioProject. If you have an **abstract** or research summary of your research project, you should add it here. Also, we recommend that at **URL** you add the DOI link to any publication of yours that is related to this data. 
+En la **Public description** provea la información que mejor describe su proyecto; esta luego se mostrará como la descripción pública de su *BioProject*. Si tiene un resumen de artículo (**abstract**) o un resumen de investigación de su proyecto de investigación, debería incluírlo aquí. También recomendamos que en el **URL** añada el enlace DOI a cualquiera de sus publicación que esté relacionada con estas secuencias. 
 <br />
 <br />
 
->#### Step 4. BioSample type<a name="biotype"></a>
+>#### Paso 4. *BioSample type* <a name="biotype"></a>
 <br />
-In this step, you will select a **Package** that best fits the nature of your Biosample. According to your selected package, the Submission Portal will supply you with a customized **attribute table** for the [next step](#bioattributes) that best describes the context of your BioSamples.
+En este paso, va a seleccionar el **Package** que mejor se ajusta al contexto de su Biosample. 
+De acuerdo con el paquete que haya seleccionado, el *Submission Portal* le proporcionará un **attribute table** para [el siguiente paso](#bioattributes) que describe de la mejor manera el contexto de sus *BioSamples*.
 
-Select the package ***MIMARKS Survey related***. In the displayed drop-down menu, select the sample type that better describes your sample.
+Por motivo del Datatón, seleccione el paquete ***MIMARKS Survey related***. En el menú desplegable que aparece, seleccione el tipo de muestra que mejor se ajuste a sus datos.
 
 <br />
 
@@ -186,10 +187,10 @@ Select the package ***MIMARKS Survey related***. In the displayed drop-down menu
 <br />
 <br />
 
->#### Step 5. BioSample attributes <a name="bioattributes"></a>
+>#### Paso 5. *BioSample attributes* <a name="bioattributes"></a>
 <br />
 
-This step provides contextual information about your samples. 
+Este paso provee información del contexto de sus muestras. 
 
 <br />
 
@@ -197,48 +198,49 @@ This step provides contextual information about your samples.
 <br />
 <br />
 
-For the **Datathon**, select ***Uploading a file using Excel format*** and use the following customed Excel table:
+Por motivo del Datatón, seleccione ***Uploading a file using Excel format*** y utilice la siguiente tabla de Excel personalizada:
 <br />
 <br />
 
 [**MIMARKS.survey.soil.5.0_Dathaton.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
 
 <br />
-Please read the instructions included in the excel carefully before filling in the values. Remember that you can only upload the tab-delimited text file version of the sheet **MIMARKS.survey.soil.5.0**. If working in Excel, export this spreadsheet as a tab-delimited file
+Por favor lea con atención las instrucciones incluídas en el excel antes de llenar la tabla. Nótese que solamente puede subir la versión del archivo de texto delimitado por tabulador (o tab-delimited text file) de la hoja de excel llamada **MIMARKS.survey.soil.5.0**.
 
-The **sample_name** you give each sample in the attribute table will be again used at the **SRA metadata table** to link the sequence data and metadata. The sample names must be the same in both Excel files for them to be linked together.
-
-<br />
-
->##### Possible Errors at this step <a name="errors1"></a>
-<br />
-
-***Error: Multiple BioSamples cannot have identical attributes***
+El **sample_name** (nombre de muestra) que le dé a cada muestra en la tabla de atributos se utilizará nuevamente en la **SRA metadata table** (tabla de metadatos de las secuencias), para ligar los archivos de las secuencias a sus respectivos metadatos. Los nombres de las muestras deben ser iguales en ambos documentos de Excel para que queden ligados correctamente.
 
 <br />
 
-**Problem**
-
-After filling out values for attributes provided in the template, your individual samples are not distinguishable by at least one or a combination of attributes.
-<br />
-
-**Solution**
-
-Make sure the combined value of all attributes is unique for each Biological sample. Note that **sample name**, **sample title**, and **description** are not included in this check for the uniqueness of the sample's attributes. If this problem arises because of biological replicates, please add a replicate column to the sheet and record the replicate numbers to differentiate them.
-
+>##### Posibles causas de error en este paso <a name="errors1"></a>
 <br />
 
 ***Error: Multiple BioSamples cannot have identical attributes***
 
 <br />
 
-**Problem**
+**Problema**
 
-Less often, this error may arise if you are attempting to deposit sequences that have already been deposited to NCBI, and the Submission Portal is preventing you from creating duplicates.
+Este error ocurre cuando, luego de haber la tabla de atributos, las muestras individuales no son distinguibles por al menos un atributo o la combinación de los atributos.
 <br />
 
-**Solution**
+**Solución**
 
+Asegúrse de que el valor combinado de todos los atributos es único para cada meustra biológica. Note que el nombre de la muestra (**sample name**), título de la muestra (**sample title**), y la descripción (**description**) no se utilizan para el chequeo automático de si los atributos de las muestras son distinguibles. Si este problema ocurre porque se trata de réplicas biológicas, por favor incluya un columna llamada *replicates* y asignele códigos diferentes a cada réplica.
+
+<br />
+
+***Error: Multiple BioSamples cannot have identical attributes***
+
+<br />
+
+**Problema**
+
+Este error puede ocurrir si está intentando depositar secuencias que han sido depositadas previamente en NCBI; y el *Submission Portal* está previniendo que deposite archivos duplicados.
+<br />
+
+**Solución**
+
+Si quiere incluí
 If you want to include an existing BioSample in the new BioProject, go back to the [General Info tab](#general) and select *Yes* to the question *Did you already register BioSamples for this data set?*. The SRA Submission Wizard will then skip the BioSample type and attributes steps.
 <br />
 
