@@ -1,7 +1,6 @@
-# Submitting 16S rRNA gene sequence data to NCBI's Sequence Read Archives
 <br />
 
-This instructive provides step-to-step instructions to deposit 16S rRNA gene amplicon sequence data.
+Este instructivo provee una guías paso a paso para depositar datos de secuenciación masiva del gen 16S en el *National Center for Biotechnology Information* (NCBI).
 <br />
 <br />
 <br />
@@ -9,96 +8,96 @@ This instructive provides step-to-step instructions to deposit 16S rRNA gene amp
 >## Table of contents
 <br />
 
-1. [Registering to NCBI](#registering)
-2. [Accessing the Sequence Read Archive (SRA)](#accessingsra)
-3. [Submitting data to SRA through the Submission Wizard](#submittingwizard)
-	1. [Aspects to consider before submitting data](#aspects)
-	2. [Submitting data](#steps)
-		1. [Step 1. Submitter](#submitter)
-		2. [Step 2. General Information](#general)
-		3. [Step 3. Project (BioProject) information](#bioproject)
-		4. [Step 4. BioSample type](#biotype)
-		5. [Step 5. BioSample attributes](#bioattributes)
-			1. [Possible Errors at this step](#errors1)
-		6. [Step 6. SRA Metadata](#metadata)
-			1. [Recommendations to avoid common errors when submitting SRA metadata](#avoiderrors)
-			2. [Submitting in new BioSamples vs submitting to already existing ones](#newvs)
-			3. [Explanation of the elements of a public display at a single SRA Sample](#elementssra)
-		7. [Step 7. Files](#files)
-			1. [Possible Errors or Warnings at this step](#errors2)
-		8. [Step 8. Review and Submit](#review)
-4. [Accessing an unfinished submission](#unfinished)
-5. [Processing of the submission](#processing)
-	1. [The Project is being reviewed by NCBI’s staff](#reviewed)
-	2. [The Project has been accepted](#accepted)
-		1. [Public display and searchable elements of a BioSample](#publicbiosample)
-		2. [Public display and searchable elements of a SRA Experiment](#publicsra)
-6. [Changing a submission](#changing)
-7. [Downloading data](#downloading)
-	1. [Downloading data corresponding to one accession number](#downloadingone#)
-	2. [Downloading data corresponding to several accession numbers](#downloadingmore)
+1. [Cómo registrarse a NCBI](#registering)
+2. [Cómo acceder al *Sequence Read Archive* (SRA)](#accessingsra)
+3. [Cómo depositar secuencias a SRA a través del *Submission Wizard*](#submittingwizard)
+	1. [Aspectos a considerar antes de depositar secuencias](#aspects)
+	2. [Depositar las secuencias](#steps)
+		1. [Paso 1. *Submitter*](#submitter)
+		2. [Paso 2. *General Information*](#general)
+		3. [Paso 3. *Project (BioProject) information*](#bioproject)
+		4. [Paso 4. *BioSample type*](#biotype)
+		5. [Paso 5. *BioSample attributes*](#bioattributes)
+			1. [Posibles causas de error en este paso](#errors1)
+		6. [Paso 6. *SRA Metadata*](#metadata)
+			1. [Recomendaciones para evitar errores comunes al depositar los metadatos](#avoiderrors)
+			2. [Depositar un nuevo *BioSample* versus depositar en uno que ya existe](#newvs)
+			3. [Explicación de los datos de acceso público en una muestra de SRA](#elementssra)
+		7. [Paso 7. Files](#files)
+			1. [Posibles causas de error o advertencia en este paso](#errors2)
+		8. [Paso 8. Review and Submit](#review)
+4. [Acceder una aplicación para depositar secuencias sin terminar](#unfinished)
+5. [Procesando la aplicación para depositar las secuencias](#processing)
+	1. [El *BioProject* está siendo revisado por el personal de NCBI](#reviewed)
+	2. [El *BioProject* ha sido aceptado](#accepted)
+		1. [Datos de acceso público de un *BioSample*](#publicbiosample)
+		2. [Datos de acceso público de un *SRA Experiment*](#publicsra)
+6. [Modificar datos que ya han sido depositados](#changing)
+7. [Descargar secuencias](#downloading)
+	1. [Descargar secuencias correspondientes a un código de acceso](#downloadingone)
+	2. [Descargar secuencias correspondientes a varios códigos de acceso](#downloadingmore)
 <br />
 <br />
 <br />
 
->## Registering to NCBI <a name="registering"></a>
+>## Cómo registrarse a NCBI <a name="registering"></a>
 <br />
-To register to NCBI follow the next steps:
+Para registrarse a NCBI siga estos pasos:
 <br />
 <br />
 
 ---
-1. [**Access NCBI's homepage**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/) and click ***Log in***.
+1. [**Acceda a la página de inicio de NCBI**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/) y haga click en ***Log in***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/home-login.png">
 <br />
 <br />
 
 ____
-2. A menu with several lo Login options will be displayed. You can choose whichever you prefer for setting up your account.
+2. Aparecerá un menu con varias opciones para registrarse. Puede escoger cualquiera de las opciones para registrar su cuenta.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/login-options.png">
 <br />
 <br />
 <br />
 
->## Accessing the Sequence Read Archive (SRA) <a name="accessingsra"></a>
+>## Cómo acceder al *Sequence Read Archive* (SRA) <a name="accessingsra"></a>
 <br />
 
-For accessing the Sequence Read Archive (SRA) follow the next steps:
+Para acceder al Sequence Read Archive (SRA) siga estos pasos:
 <br />
 <br />
 ____
-1. While being logged in, [**Access NCBI's homepage**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/).
+1. Luego de haber iniciado sessión, , [**acceda a la página de inicio de NCBI**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/).
 
 <br />
 
 ____
-2. Click ***Submit***.
+2. Haga click en ***Submit***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/home-submit.png">
 <br />
 <br />
 
 ____
-3. The main page of the Submission Portal will be displayed. For the occasion of the Datathon, ***write 16S rRNA*** in the search bar and ***click SRA***. 
+3. Aparecerá la página principal del *Submission Portal*. Por motivo del Datatón, ***escriba 16S rRNA*** en la barra de búsqueda y haga ***click en SRA***. 
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/portal-submit.png">
 <br /> 
 <br />
 
 ____
-4. A webpage with information about the Sequence Read Archive (SRA) will be displayed. SRA specializes in high throughput sequence data, including 16S rRNA gene sequence data.Click ***Submit***.
+4. Aparecerá un página con información acerca del *Sequence Read Archive* (SRA). El SRA se especializa en datos de secuencia de alto rendimiento, incluyendo las secuencias del 16S rRNA. Haga click en ***Submit***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/sra-submit.png">
 <br />
 <br />
 <br />
 
->## Submitting data to SRA Submission Wizard] <a name="submittingwizard"></a>
+>## Cómo depositar secuencias a SRA a través del *Submission Wizard* <a name="submittingwizard"></a>
 <br />
 
->### Aspects to consider before submitting data <a name="aspects"></a>
+>### Aspectos a considerar antes de depositar secuencias <a name="aspects"></a>
 <br />
 
 - If the data comes from a human study, donor consent is usually necessary.
