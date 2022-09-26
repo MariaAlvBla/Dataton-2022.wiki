@@ -1,6 +1,6 @@
 <br />
 
-Este instructivo provee una guías paso a paso para depositar datos de secuenciación masiva del gen 16S en el *National Center for Biotechnology Information* (NCBI).
+Este instructivo provee una guía paso a paso para depositar datos de secuenciación masiva del gen 16S en el *National Center for Biotechnology Information* (NCBI).
 <br />
 <br />
 <br />
@@ -38,7 +38,6 @@ Este instructivo provee una guías paso a paso para depositar datos de secuencia
 	2. [Descargar secuencias correspondientes a varios códigos de acceso](#downloadingmore)
 <br />
 <br />
-<br />
 
 >## Cómo registrarse a NCBI <a name="registering"></a>
 <br />
@@ -68,7 +67,7 @@ Para acceder al Sequence Read Archive (SRA) siga estos pasos:
 <br />
 <br />
 ____
-1. Luego de haber iniciado sessión, , [**acceda a la página de inicio de NCBI**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/).
+1. Luego de haber iniciado sesión, , [**acceda a la página de inicio de NCBI**](https://external.ink?to=https://www.ncbi.nlm.nih.gov/).
 
 <br />
 
@@ -106,18 +105,18 @@ ____
 
 - Varios depósitos pueden estar ligados al mismo *BioProject*, por lo tanto, todas las secuencias de estos depósitos pueden ser accesados a través del código del *BioProject*.
 
-- Cada archivo fastq debería tener un tamaño menor a 100 GB. Si aún los archivos comprimidos son más grandes de 100 GB, por favor divídalos antes de depositarlos.
+- Cada archivo fastq, que desea depositar, debe tener un tamaño menor a 100 GB. Si aún los archivos comprimidos son más grandes que 100 GB, por favor divídalos antes de depositarlos.
 
 <br />
 
 
 >### Depositar las secuencias <a name="steps"></a>
 <br />
-Este proceso se lleva a cabo en varios pasos separados. Para guardar su progreso luego de completar cada paso, haga click en ***Continue***. Puede revisar o hacer cambios a los pasos previos haciendo click en las pestañas correspondientes.
+Este proceso se lleva a cabo mediante varios pasos separados. Para guardar su progreso luego de completar un paso, haga click en ***Continue***. Puede revisar o hacer cambios a los pasos previos haciendo click en las pestañas correspondientes.
 
 En cualquier momento, luego de haber guardado su progreso, puede salir del portal de NCBI y [continuar el depósito luego](#unfinished). Si, sin embargo, hace click en el botón de ***Submit*** en el [último paso](#review), [hacer nuevos cambios va a requerir pasos adicionales](#changing). 
 
-Puede se que en momentos en que está guardando su progreso le aparezcan mensake de error (*Error*) o de advertencia (*Warning*). Los mensajes de error describen el error que ha ocurrido y sugieren una solución. El error debe corregirse para poder continuar con el siguiente paso. Por otra parte, los mensajes de precaución previenen posibles errores, pero no deben ser corregidos necesariamente para continuar con los siguientes pasos. 
+Puede se que en momentos en que está guardando su progreso le aparezcan mensajes de error (*Error*) o de advertencia (*Warning*). Los mensajes de error describen el error que ha ocurrido y sugieren una solución. El error debe corregirse para poder continuar con el siguiente paso. Por otra parte, los mensajes de precaución previenen posibles errores, pero no deben ser corregidos necesariamente para continuar con los siguientes pasos. 
 
 <br />
 
@@ -129,7 +128,7 @@ Puede se que en momentos en que está guardando su progreso le aparezcan mensake
 <br />
 <br />
 
-Aquí, la persona que está depositando los datos debe incluír su información profesional. Recomendamos que use su **e-mail** institucional y que escriba la información de la **institution** para la que usted trabaja.
+Aquí, la persona que está depositando los datos debe incluír su información profesional. Recomendamos que use su **e-mail** institucional y que escriba la información de la **institución (institution)** para la que usted trabaja.
 
 <br />
 
@@ -141,9 +140,10 @@ Aquí, la persona que está depositando los datos debe incluír su información 
 <br />
 <br />
 
-El **BioProject** representa el proyecto de investigación del cual se originan las secuencias. La información que se incluye en el **Biosample** provee contexto experimental a las secuencias. Cada metagenoma, tipo de tejido, o tratamiento debe tener su propio *Biosample*; pero las réplicas biológicas y técnicas no son consideradas *BioSamples* únicos. Si las secuencias que va a depositar no están ligadas a ningún depósito previo, seleccione **No** en las categorias del *BioProject* y *BioSample* en este paso. 
+El ***BioProject*** representa el proyecto de investigación del cual se originan las secuencias. La información que se incluye en el ***BioSample*** provee contexto experimental a las secuencias. Cada metagenoma, tipo de tejido, o tratamiento debe tener su propio *Biosample*; pero las réplicas biológicas y técnicas no son consideradas *BioSamples* únicos. Si las secuencias que va a depositar no están ligadas a ningún depósito previo, seleccione **No** en las categorias del *BioProject* y *BioSample* en este paso. 
 
 *Nota: usualmente cada muestra va a tener su propio *BioSample*. Si no está seguro, es mejor que cada muestra tenga un BioSample separado.*
+----------------------------voy por aquí revisando
 
 <br />
 
