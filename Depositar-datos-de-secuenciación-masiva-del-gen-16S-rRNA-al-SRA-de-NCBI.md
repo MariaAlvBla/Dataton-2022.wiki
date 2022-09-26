@@ -240,33 +240,32 @@ Este error puede ocurrir si está intentando depositar secuencias que han sido d
 
 **Solución**
 
-Si quiere incluí
-If you want to include an existing BioSample in the new BioProject, go back to the [General Info tab](#general) and select *Yes* to the question *Did you already register BioSamples for this data set?*. The SRA Submission Wizard will then skip the BioSample type and attributes steps.
+Si desea incluír un *BioSample* que ya existe en el nuevo *BioProject* regrese a la [pestaña *General Info*](#general) y seleccione ***Yes*** a la pregunta *Did you already register BioSamples for this data set?*. El *SRA Submission Wizard* se saltará los pasos del [tipo](#biotype) y [attributos](#bioattributes) del *BioSample*.
 <br />
 
-If you are using the [**SRA_metadata_Datathon.xlsx**, in the SRA metadata step](#metadata), you need to change the name of the first column from **sample_name** to **biosample_accession**. Then you can add the existing BioSample's accession numbers **(SAMN#)** to link the new sequence files to the already existing BioSamples, and to include them in the new BioProject. 
+Si está utilizando la tabla [**SRA_metadata_Datathon.xlsx**, en el paso SRA metadata](#metadata), debe cambiar el nombre de la primera columna de **sample_name** a **biosample_accession**. De esa forma podrá añadir los códigos de acceso de los *BioSamples (SAMN#)* para ligar los archivos de las nuevas secuencias a los *Biosamples* pre existentes, y así inluirlos en el nuevo *BioProject*. 
 <br />
 <br />
 
-To find the accession numbers of Biosamples you already registered go to the [Submission Portal](#accessingsra) and follow the next steps: 
+Para encontrar los códigos de acceso de *BioSamples* que registró previamente, vaya al [Submission Portal](#accessingsra) y siga estos pasos: 
 <br />
 <br />
 
 ____
-1. Click ***My submissions***.
+1. Haga click en ***My submissions***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/portal-submissions.png">
 <br />
 <br />
 
 ____
-2. Click ***objects*** in the BioSample section of the Project. 
+2. Haga click en ***objects*** en la sección de *BioSample* del *BioProject* (estos son los *BioSamples* pre existentes que fueron creados o registrados dentro de un *BioProject* anteriormente). 
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/my-submissions.png">
 <br />
 <br />
 
->#### Step 6. SRA Metadata<a name="metadata"></a>
+>#### Paso 6. SRA Metadata<a name="metadata"></a>
 <br />
 
 The SRA metadata describes the technical aspects of each sequencing experiment: the sequencing libraries, preparation techniques, and the names of the data files. 
