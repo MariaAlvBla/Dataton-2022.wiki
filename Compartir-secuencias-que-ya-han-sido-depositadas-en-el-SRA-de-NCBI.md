@@ -126,14 +126,14 @@ ____
 <br />
 
 ____
-3. Para descargar todos los *Runs* incluídos en un *BioProject* o *BioSample*, haga click en ***Metadata*** en la opción ***Total***.
+3. Para descargar **todos** los *Runs* incluídos en un *BioProject* o *BioSample*, haga click en ***Metadata*** en la opción ***Total***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/download-all-metadata.png" width=90% height=90%>
 <br />
 <br />
 
 ____
-Alternativamente puede descargar *Runs* específicos al seleccionar las casillas correspondientes a los *Runs* de su interés y haciendo click en ***Metadata*** en la opción **Selected**.
+Alternativamente puede descargar *Runs* **específicos** al seleccionar las casillas correspondientes a los *Runs* de su interés y haciendo click en ***Metadata*** en la opción **Selected**.
 <br />
 <br />
 
@@ -145,7 +145,7 @@ Alternativamente puede descargar *Runs* específicos al seleccionar las casillas
 >## Transferir los metadatos a la tabla personalizada del Datatón <a name="transfering"></a>
 <br />
 
-Luego de haber descargado la tabla resumen de NCBI, debe abrirla utilizando [ajustes específicos](#opening), de forma que la información se muestre correctamente. Luego de haberlo abierto, una parte de los datos deben ser [transferidos a una tabla personalizada](#filling) que ha sido creada para el Datatón. The esta forma nos aseguramos de que todos los datos que se compartan tienen un formato consistente. 
+Luego de haber descargado la tabla resumen de NCBI, debe abrirla utilizando [ajustes específicos](#opening), de forma que la información se muestre correctamente. Luego de haberla abierto, una parte de los datos deben ser [transferidos a una tabla personalizada](#filling) que ha sido creada para el Datatón. De esta forma nos aseguramos de que todos los datos que se compartan tienen un formato consistente. 
 
 <br />
 
