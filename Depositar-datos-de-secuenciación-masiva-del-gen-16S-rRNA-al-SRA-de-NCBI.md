@@ -112,6 +112,7 @@ ____
 
 >### Depositar las secuencias <a name="steps"></a>
 <br />
+
 Este proceso se lleva a cabo mediante varios pasos separados. Para guardar su progreso luego de completar un paso, haga click en ***Continue***. Puede revisar o hacer cambios a los pasos previos haciendo click en las pestañas correspondientes.
 
 En cualquier momento, luego de haber guardado su progreso, puede salir del portal de NCBI y [continuar el depósito luego](#unfinished). Si, sin embargo, hace click en el botón de ***Submit*** en el [último paso](#review), [hacer nuevos cambios va a requerir pasos adicionales](#changing). 
@@ -303,7 +304,9 @@ Cuando se deposita un proyecto, el **SRA Experiment** muestra la combinación ú
 <br />
 
 >##### Depositar un nuevo *BioSample* versus depositar en uno que ya existe <a name="newvs"></a>
+
 <br />
+
 Cuando deposite nuevos *BioSamples* durante el [paso *BioSample attributes*](#bioattributes), un nombre específico para cada muestra es asignado en la columna **sample_name** del [archivo **MIMARKS.survey.soil.5.0_Dathaton.xlsx**](#bioattributes). En el paso *SRA Metadata*, en la [tabla **SRA_metadata_Dathaton.xlsx**](#metadata), el **sample_name** debe corresponder con el que se le dió al nuevo *BioSample* para ligar correctamente las secuencias a los metadatos.
 
 Si, por otra parte, quiere depositar secuencias a *BioSamples* preexistentes, debe cambiar el nombre de la primera columna del Excel **SRA_metadata_Dathaton.xlsx** de **sample_name** a **biosample_accession**. De esa forma puede añadir los códigos de acceso de *BioSamples* (SAMN#) preexistentes para ligar los nuevos archivos de secuencias a dichos *BioSamples*. Los *BioSamples* preexistentes y las nuevas secuencias también serán parte del nuevo *BioProject*. Cómo encontrar los códigos de acceso de *BioSamples* se explicó en el [paso 4](#errors1).
@@ -529,9 +532,9 @@ ____
 <br />
 
 La página de edición del *BioProject* permite lo siguiente:
-
 <br />
-	
+
+
 - *** Editar (Edit)*** campos que fueron escritos durante el proceso de depósito.
 	
 - ***Añadir (Add)*** información que no fue escrita durante el proceso de depósito.
