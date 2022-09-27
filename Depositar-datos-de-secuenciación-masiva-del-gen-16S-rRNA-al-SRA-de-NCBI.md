@@ -143,8 +143,6 @@ Aquí, la persona que está depositando los datos debe incluír su información 
 El ***BioProject*** representa el proyecto de investigación del cual se originan las secuencias. La información que se incluye en el ***BioSample*** provee contexto experimental a las secuencias. Cada metagenoma, tipo de tejido, o tratamiento debe tener su propio *Biosample*; pero las réplicas biológicas y técnicas no son consideradas *BioSamples* únicos. Si las secuencias que va a depositar no están ligadas a ningún depósito previo, seleccione **No** en las categorias del *BioProject* y *BioSample* en este paso. 
 
 *Nota: usualmente cada muestra va a tener su propio *BioSample*. Si no está seguro, es mejor que cada muestra tenga un BioSample separado.*
-----------------------------voy por aquí revisando
-
 <br />
 
 <img src="https://github.com/MariaAlvBla/Dataton-2022/blob/main/First%20time%20upload%20images/diagram.png" width=80% height=80%>
@@ -155,11 +153,11 @@ Dependiendo de sus respuestas en este paso, los siguientes pasos van a seguir un
 
 <br />
 
-<img src="https://github.com/MariaAlvBla/Dataton-2022/blob/main/First%20time%20upload%20images/pathway-map.png" width=80% height=80%>
+<img src="https://github.com/MariaAlvBla/Dataton-2022/blob/main/First%20time%20upload%20images/pathway-map.png" width=95% height=95%>
 <br />
 <br />
 
-La fecha de lanzamiento (**release date**) por defecto es inmediatamente luego del procesamiento de las muestras (**Release immediately following processing**), pero puede seleccionar un fecha específica para publicar los datos. Si no sabe la fecha exacta puede cambiarla, aún luego de haber terminado el proceso de depósito, haciendo click en la pestaña [***Manage tab*** en el *Submission Portal*](#changing).
+La fecha de lanzamiento (**release date**) por defecto es inmediatamente luego del procesamiento de las muestras (**Release immediately following processing**), pero puede seleccionar un fecha específica para publicar los datos. Si no sabe la fecha exacta puede cambiarla aún luego de haber terminado el proceso de depósito, haciendo click en la pestaña [***Manage tab*** en el *Submission Portal*](#changing).
 <br />
 <br />
 
@@ -170,14 +168,14 @@ La fecha de lanzamiento (**release date**) por defecto es inmediatamente luego d
 <br />
 <br />
 
-En la **Public description** provea la información que mejor describe su proyecto; esta luego se mostrará como la descripción pública de su *BioProject*. Si tiene un resumen de artículo (**abstract**) o un resumen de investigación de su proyecto de investigación, debería incluírlo aquí. También recomendamos que en el **URL** añada el enlace DOI a cualquiera de sus publicación que esté relacionada con estas secuencias. 
+En la **Public description** provea la información que mejor describe su proyecto; esta luego se mostrará como la descripción pública de su *BioProject*. Si tiene un resumen de artículo (**abstract**) o un resumen de su proyecto de investigación, debería incluírlo aquí. También recomendamos que en el **URL** añada el enlace DOI de cualquiera de sus publicaciones que esté relacionada con estas secuencias. 
 <br />
 <br />
 
 >#### Paso 4. *BioSample type* <a name="biotype"></a>
 <br />
-En este paso, va a seleccionar el **Package** que mejor se ajusta al contexto de su Biosample. 
-De acuerdo con el paquete que haya seleccionado, el *Submission Portal* le proporcionará un **attribute table** para [el siguiente paso](#bioattributes) que describe de la mejor manera el contexto de sus *BioSamples*.
+
+En este paso, va a seleccionar el **Package** que mejor se ajusta al contexto de su Biosample. De acuerdo con el paquete que haya seleccionado, el *Submission Portal* le proporcionará un **attribute table** para [el siguiente paso](#bioattributes) que se ajusta de la mejor manera el contexto de sus *BioSamples*.
 
 Por motivo del Datatón, seleccione el paquete ***MIMARKS Survey related***. En el menú desplegable que aparece, seleccione el tipo de muestra que mejor se ajuste a sus datos.
 
@@ -205,9 +203,10 @@ Por motivo del Datatón, seleccione ***Uploading a file using Excel format*** y 
 [**MIMARKS.survey.soil.5.0_Dathaton.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
 
 <br />
-Por favor lea con atención las instrucciones incluídas en el excel antes de llenar la tabla. Nótese que solamente puede subir la versión del archivo de texto delimitado por tabulador (o tab-delimited text file) de la hoja de excel llamada **MIMARKS.survey.soil.5.0**.
 
-El **sample_name** (nombre de muestra) que le dé a cada muestra en la tabla de atributos se utilizará nuevamente en la **SRA metadata table** (tabla de metadatos de las secuencias), para ligar los archivos de las secuencias a sus respectivos metadatos. Los nombres de las muestras deben ser iguales en ambos documentos de Excel para que queden ligados correctamente.
+Por favor lea con atención las instrucciones incluídas en el excel antes de llenar la tabla. Nótese que solamente puede subir la versión del archivo de texto delimitado por tabulador ( *tab-delimited text file*) de la hoja de excel llamada **MIMARKS.survey.soil.5.0**.
+
+El nombre de muestra (**sample_name**) que le dé a cada muestra en la tabla de atributos se utilizará nuevamente en la tabla de metadatos de las secuencias (**SRA metadata table**), para ligar los archivos de las secuencias a sus respectivos metadatos. Los nombres de las muestras deben ser iguales en ambos documentos de Excel para que queden ligados correctamente.
 
 <br />
 
@@ -220,12 +219,12 @@ El **sample_name** (nombre de muestra) que le dé a cada muestra en la tabla de 
 
 **Problema**
 
-Este error ocurre cuando, luego de haber la tabla de atributos, las muestras individuales no son distinguibles por al menos un atributo o la combinación de los atributos.
+Este error ocurre cuando, luego de haber completado la tabla de atributos, las muestras individuales no son distinguibles por al menos un atributo o la combinación de los atributos.
 <br />
 
 **Solución**
 
-Asegúrse de que el valor combinado de todos los atributos es único para cada meustra biológica. Note que el nombre de la muestra (**sample name**), título de la muestra (**sample title**), y la descripción (**description**) no se utilizan para el chequeo automático de si los atributos de las muestras son distinguibles. Si este problema ocurre porque se trata de réplicas biológicas, por favor incluya un columna llamada *replicates* y asignele códigos diferentes a cada réplica.
+Asegúrse de que el valor combinado de todos los atributos sea  único para cada muestra biológica. Note que el nombre de la muestra (**sample name**), título de la muestra (**sample title**), y la descripción (**description**) no se utilizan para el chequeo automático de si los atributos de las muestras son distinguibles. Si este problema ocurre porque se trata de réplicas biológicas, por favor incluya un columna llamada *replicates* y asígnele códigos diferentes a cada réplica.
 
 <br />
 
@@ -235,15 +234,15 @@ Asegúrse de que el valor combinado de todos los atributos es único para cada m
 
 **Problema**
 
-Este error puede ocurrir si está intentando depositar secuencias que han sido depositadas previamente en NCBI; y el *Submission Portal* está previniendo que deposite archivos duplicados.
+Este error puede ocurrir si está intentando depositar secuencias que ya han sido depositadas previamente en NCBI; y el *Submission Portal* está previniendo que deposite archivos duplicados. El portal detecta las secuencias duplicadas a través del nombre de los archivos.
 <br />
 
 **Solución**
 
-Si desea incluír un *BioSample* que ya existe en el nuevo *BioProject* regrese a la [pestaña *General Info*](#general) y seleccione ***Yes*** a la pregunta *Did you already register BioSamples for this data set?*. El *SRA Submission Wizard* se saltará los pasos del [tipo](#biotype) y [attributos](#bioattributes) del *BioSample*.
+Si al nuevo BioProject quiere incluír un *BioSample* que ya existe, y las secuencias vinculadas a este, regrese a la [pestaña *General Info*](#general) y seleccione ***Yes*** a la pregunta *Did you already register BioSamples for this data set?*. El *SRA Submission Wizard* se saltará los pasos del [tipo](#biotype) y [attributos](#bioattributes) del *BioSample*.
 <br />
 
-Si está utilizando la tabla [**SRA_metadata_Datathon.xlsx**, en el paso SRA metadata](#metadata), debe cambiar el nombre de la primera columna de **sample_name** a **biosample_accession**. De esa forma podrá añadir los códigos de acceso de los *BioSamples (SAMN#)* para ligar los archivos de las nuevas secuencias a los *Biosamples* pre existentes, y así inluirlos en el nuevo *BioProject*. 
+Si está utilizando la tabla [**SRA_metadata_Datathon.xlsx**, en el paso SRA metadata](#metadata), debe cambiar el nombre de la primera columna de **sample_name** a **biosample_accession**. De esa forma podrá añadir los códigos de acceso de los *BioSamples (SAMN#)* para ligar los archivos de las nuevas secuencias a los *Biosamples* preexistentes, y así incluirlos en el nuevo *BioProject*. 
 <br />
 <br />
 
@@ -259,7 +258,7 @@ ____
 <br />
 
 ____
-2. Haga click en ***objects*** en la sección de *BioSample* del *BioProject* (estos son los *BioSamples* pre existentes que fueron creados o registrados dentro de un *BioProject* anteriormente). 
+2. Haga click en ***objects*** en la sección de *BioSample* del *BioProject*. Estos son los *BioSamples* preexistentes que fueron creados o registrados dentro de un *BioProject* anteriormente. 
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/my-submissions.png">
 <br />
@@ -283,19 +282,21 @@ Por motivo del **Datatón**, seleccione ***Uploading a file using Excel format**
 [**SRA_metadata_Datathon.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
 
 <br />
-Por favor lea con detenimiento las intrucciones incluídas en la tabla antes de llenar los valores. Nótese que solamente puede subir la versión del archivo de texto delimitado por tabulador (o tab-delimited text file) de la hoja de excel llamada **SRA data**.
+
+Por favor lea con detenimiento las intrucciones incluídas en la tabla antes de llenar los valores. Nótese que solamente puede subir la versión del archivo de texto delimitado por tabulador (o *tab-delimited text file*) de la hoja de excel llamada **SRA data**.
 
 Cuando se deposita un proyecto, el **SRA Experiment** muestra la combinación única de técnicas que fue utilizada para secuenciar una muestra en particular (p. ej., cada combinación de **library + sequencing strategy + layout + instrument model** representa un experimento diferente). 
-_Nota: la mayoría del tiempo todas las muestras dentro de un proyecto se secuencian utilizando las mismas técnicas y por lo tanto pertenecen a un único Experimento. La excepción más común es cuando does regiones de un gen (p. ej., 16S rRNA y ITS) son secuenciadas para el mismo proyecto. 
+
+*Nota: la mayoría del tiempo todas las muestras dentro de un proyecto se secuencian utilizando las mismas técnicas y por lo tanto pertenecen a un único Experimento. La excepción más común es cuando does regiones de un gen (p. ej., 16S rRNA y ITS) son secuenciadas para el mismo proyecto.*
 
 <br />
 
 >##### Recomendaciones para evitar errores comunes al depositar los metadatos <a name="avoiderrors"></a>
 <br />
 
-- Archivos de datos de extremos emparejados (*paired-end*), tanto hacia adelante (forward) como inversos, (reverse) deben colocarse juntos en el mismo **Run** para que los dos archivos se procesen correctamente como una sola leída. Esto se logra colocando el archivo hacia adelante y el inverso en la misma fila de la tabla de Excel. Todos los archivos que hayan sido registrados en un **Run** se combinarán para formar un solo **sra archive file**. Por lo tanto, archivos de diferentes muestras o experimentos no debería agruparse en el mismo **Run**.
+- Archivos de datos de extremos emparejados (*paired-end*), tanto hacia adelante (*forward*) como inversos, (*reverse*) deben colocarse juntos en la misma leída (**Run**) para que los dos archivos se procesen correctamente como una sola leída. Esto se logra colocando el archivo hacia adelante y el inverso en la misma fila de la hoja de Excel. Todos los archivos que hayan sido registrados bajo un mismo **Run** se combinarán para formar un solo **sra archive file**. Por lo tanto, archivos de diferentes muestras o experimentos no debería agruparse en el mismo **Run**.
 
-- El nombre de el(los) archivo(s) para los **Experiments** no debe incluír ninguna información sensible, porque aparecerán publicamente en la nube the Google y AWS.
+- El nombre de el(los) archivo(s) para los **Experiments** no deben incluír ninguna información sensible porque aparecerán publicamente en la nube the Google y AWS.
 
 - Evite depositar archivos duplicados porque el portal no lo permite y dichos archivos pueden ser borrados sin previo aviso.
 
@@ -304,6 +305,9 @@ _Nota: la mayoría del tiempo todas las muestras dentro de un proyecto se secuen
 >##### Depositar un nuevo *BioSample* versus depositar en uno que ya existe <a name="newvs"></a>
 <br />
 Cuando deposite nuevos *BioSamples* durante el [paso *BioSample attributes*](#bioattributes), un nombre específico para cada muestra es asignado en la columna **sample_name** del [archivo **MIMARKS.survey.soil.5.0_Dathaton.xlsx**](#bioattributes). En el paso *SRA Metadata*, en la [tabla **SRA_metadata_Dathaton.xlsx**](#metadata), el **sample_name** debe corresponder con el que se le dió al nuevo *BioSample* para ligar correctamente las secuencias a los metadatos.
+
+Si, por otra parte, quiere depositar secuencias a *BioSamples* preexistentes, debe cambiar el nombre de la primera columna del Excel **SRA_metadata_Dathaton.xlsx** de **sample_name** a **biosample_accession**. De esa forma puede añadir los códigos de acceso de *BioSamples* (SAMN#) preexistentes para ligar los nuevos archivos de secuencias a dichos *BioSamples*. Los *BioSamples* preexistentes y las nuevas secuencias también serán parte del nuevo *BioProject*. Cómo encontrar los códigos de acceso de *BioSamples* se explicó en el [paso 4](#errors1).
+
 <br />
 <br />
 
@@ -316,7 +320,7 @@ Cuando deposite nuevos *BioSamples* durante el [paso *BioSample attributes*](#bi
 >#### Paso 7. Files <a name="files"></a>
 <br />
 
-En este paso va a subir los archivos que haya especificado en el [**documento de excel del SRA Metadata**](#metadata). Los archivos pueden comprimirse utilizando gzip or bzip2 y pueden depositarse como archivos _tar, pero comprimir los archivos no es obligatorio. Subir archivos zip no es permitido. Si sube una carpeta comprimida tar, debe especificar el nombre de cada archivo dentro de la carpeta, no el nombre del folder.
+En este paso va a subir los archivos especificados en el [**documento de excel del SRA Metadata**](#metadata). Los archivos pueden comprimirse utilizando gzip or bzip2 y pueden depositarse como archivos *tar*, pero comprimir los archivos no es obligatorio. Subir archivos con formato zip no se permite. Si sube una carpeta comprimida *tar*, debe especificar el nombre de cada archivo dentro de la carpeta, no el nombre del folder.
 
 <br />
 
@@ -326,9 +330,9 @@ En este paso va a subir los archivos que haya especificado en el [**documento de
 
 Recomendamos que utilice la opción ***Web browser upload via HTTP or Aspera Connect plugin*** para subir los archivos; a menos que tenga más de 10 GB en archivos, o más de 300 archivos para subir a la vez.
 
-Además recomendamos que selecciones ***Autofinish submission*** una vez que los archivos han se terminaron de subir. Tome en consideración que dependiendo del tamaño y el número de archivo, este proceso puede durar ya sea unos minutos o varias horas. 
+Además, recomendamos que seleccione ***Autofinish submission*** una vez que los archivos se han terminaron de subir. Tome en consideración que dependiendo del tamaño y el número de archivos, este proceso puede durar desde un par de minutos o varias horas. 
 
-No olvide hacer click en ***Continue*** para guardar su proceso. Si no lo hace tendrá que volver a subir los archivos.
+No olvide hacer click en ***Continue*** para guardar su proceso. Si no lo hace y cierra el navegador o cambia de pestaña tendrá que volver a subir los archivos.
 <br />
 <br />
 
@@ -346,7 +350,7 @@ Ha subido archivos que no están indicados en su excel *SRA Metadata*.
 
 **Solución**
 
-Si no pretende incluír estos archivos un este depósito, haga click en continuar. Todos los archivos que no estén en la lista del *SRA Metadata* serán ignorados. Si, por otro lado, quiere incluír estos archivos, regrese al [paso *SRA Metadata*](#metadata) y corrija o agregue los nombres de los archivos que no fueron reconocidos.
+Si no pretende incluír estos archivos un este depósito, haga click en **Continue**. Todos los archivos que no estén en la lista del *SRA Metadata* serán ignorados. Si, por otro lado, quiere incluír estos archivos, regrese al [paso *SRA Metadata*](#metadata) y corrija o agregue los nombres de los archivos que no fueron reconocidos.
 
 <br />
 
@@ -356,12 +360,12 @@ Si no pretende incluír estos archivos un este depósito, haga click en continua
 
 **Problema**
 
-El programa no encuentra todos los archivos cuyos nombres han sido incluídos en la tabla del *SRA Metadata table*, .
+El programa no encuentra todos los archivos cuyos nombres han sido incluídos en la tabla del *SRA Metadata table*.
 <br />
 
 **Solución**
 
-Suba los archivos que están reportados como perdidos. Además, revise que los nombres de los archivos (*filenames*) han sido incluídos en su tabla de metadatos y que las extensiones de los archivos (.fq, .fastq, .sff, etc.) corresponden a las de los archivos que quiere subir. Si el problema yace en el nombre de los archivos, regrese a la [pestaña de *SRA Metadata*](#metadata), borre su archivo de texto y suba una nueva versión en que haya corregido los nombres de los archivos.
+Suba los archivos que están reportados como perdidos. Además, revise que los nombres de los archivos (*filenames*) , incluídas las extensiones (.fq, .fastq, .sff, etc.), que están en su tabla de metadatos corresponden a las de los archivos que quiere subir. Si el problema yace en el nombre de los archivos, regrese a la [pestaña de *SRA Metadata*](#metadata), borre su archivo de texto y suba una nueva versión en que haya corregido los nombres de los archivos.
 
 <br />
 
@@ -376,7 +380,7 @@ Este error ocurre ya sea porque alguno de sus archivos está corrupto o el archi
 
 **Solución**
 	
-Vuelva a subir los archivos que fueron reportados como corruptos. Para esto, haga click en el botón *Fix* y siga las instrucciones. Los nombres de los archivos deben ser los mismos. Antes de volver a subir los archivos, revise que estos no se están corruptos.
+Vuelva a subir los archivos que fueron reportados como corruptos. Para esto, haga click en el botón *Fix* y siga las instrucciones para subir de nuevo los archivos. Asegúrese de que los nombres de los archivos que va a subir son iguales a los de los originales.
 <br />
 <br />
 	
@@ -420,7 +424,7 @@ ____
 <br />
 
 ____
-4. Encuentre el depósito que diga ***Unfinished*** y que tiene el título del *BioProject* o el **submission ID (SUB#)** que está buscando.
+4. Encuentre el depósito que diga ***Unfinished*** y que tiene el título del *BioProject* o el *submission ID (SUB#)* que está buscando.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/unfinished-submission.png">
 <br />
@@ -433,9 +437,9 @@ ____
 >### El *BioProject* está siendo revisado por el personal de NCBI<a name="reviewed"></a>
 <br />
 
-Una vez depositado, el depósito debe ser procesado. Probablemente recibirá retroalimentación a más tardar 24 horas luego de haber realizado el depósito.
+Una vez depositado, el depósito será procesado automáticamente. Probablemente recibirá retroalimentación a más tardar 24 horas luego de haber realizado el depósito.
 
-Si su depósito se registró correctamente recibirá el siguiente correo electrónico. 
+Si su depósito se registró correctamente recibirá el siguiente correo electrónico: 
 
 <br />
 
@@ -443,14 +447,14 @@ Si su depósito se registró correctamente recibirá el siguiente correo electr�
 <br />
 <br />
 
-El código del *BioProject* que se le otorgue será permanente y única, pero no le aparecerá a otros usuarios hasta que el personal de NCBI lo haya terminado de procesar. Le pedimos que por favor provea el código del BioProject para incluírlo en la **base de datos del Datatón**.
+El código del *BioProject* que se le otorgue será permanente y único, pero no le aparecerá a otros usuarios hasta que el personal de NCBI lo haya terminado de procesar. Si desea que su *BioProject* esté incluído en la **base de datos del Datatón**, indíquenos el código de acceso que se le ha otorgado (PRJNA#).
 <br />
 <br />
 
 >### El *BioProject* ha sido aceptado <a name="accepted"></a>
 <br />
 	
-Luego de que los datos depositados hayan terminado de ser procesados recibirá el siguiente correo electrónico.
+Luego de que los datos depositados hayan terminado de ser procesados, recibirá el siguiente correo electrónico:
 
 <br />
 
@@ -486,7 +490,7 @@ El **BioSample (SAMN#)** es un código de identificación de *BioSamples* espec�
 Los elementos marcados son:
 <br />
 
-- **Experiment (SRX#)**: código de identificación del instrumento y la información de la librería de una muestra especifica (SRS#).
+- **Experiment (SRX#)**: código de identificación del instrumento y la información de la librería de una muestra específica (SRS#).
 
 - **Study (SRP#)**: código de identificación de un estudio dentro de un *BioProject*.
 
@@ -499,7 +503,7 @@ Los elementos marcados son:
 >## Modificar datos que ya han sido depositados<a name="changing"></a>
 <br />
 
-Siga estos pasos:
+Si desea modificar depósitos anteriores, siga estos pasos:
 <br />
 <br />
 ____
@@ -518,13 +522,14 @@ ____
 <br />
 
 ____
-4. Seleccione el **BioProject (PRJNA#)** que quiere corregir. En este buscador también puede filtrar por *BioSamples* en la ***pestaña de BioSample*** o por *Experiments* en la ***pestaña de SRA***. Desafortunamente si utiliza los últimos dos filtros, la información presentada por el Data Manager en realidad no se puede editar. 
+4. Seleccione el **BioProject (PRJNA#)** que quiere corregir. En este buscador también puede filtrar por **BioSamples en la pestaña de BioSample** o por **Experiments en la pestaña de SRA**. Desafortunamente si utiliza los últimos dos filtros, la información presentada por el Data Manager no es editable. 
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/click-manage-data.png" width=80% height=80%>
 <br />
 <br />
 
 La página de edición del *BioProject* permite lo siguiente:
+
 <br />
 	
 - *** Editar (Edit)*** campos que fueron escritos durante el proceso de depósito.
@@ -539,11 +544,11 @@ La página de edición del *BioProject* permite lo siguiente:
 <br />
 <br />
 
-Si quiere añadir más secuencias a un *BioProject* o *Biosample* existentes, [cree un nuevo depósito](#accessingsra) e indique el código de acceso del *BioProject (PRJNA#)* o *Biosample (SAMN#)*, al que quiere ligar las nuevas secuencias, cuando se le pida. 
+Si quiere añadir más secuencias a un *BioProject* o *Biosample* preexistentes, [cree un nuevo depósito](#accessingsra) e indique el código de acceso del *BioProject (PRJNA#)* o *Biosample (SAMN#)*, al que quiere ligar las nuevas secuencias en el [paso 2](#general). 
 
 Si quiere cambiar los atributos o eliminar un *BioProject* or *BioSample* que ya ha sido depositado, pero que no necesariamente ha sido aceptado, debe contactar a bioprojecthelp@ncbi.nlm.nih.gov o biosamplehelp@ncbi.nlm.nih.gov en el caso de depósitos de *BioProjects* y *BioSamples* respectivamente.
 
-Luego the que un **Run** se ha cargado, ni su archivos ni los nombres de los archivos pueden cambiarse. Si quiere cambiarlos debe depositar nuevos archivos en un depósito separado usando los códigos de acceso de [*BioProjects* o *BioSamples* que ya existen](#general) y solicitado que se retire el **Run** que tiene los documentos viejos. La solicitud de retiro se puede hacer escribiendo al servicio de atención al cliente de NCBI.
+Luego de que un **Run** se ha cargado, ni los archivos ni los nombres de los archivos se pueden cambiar. Si quiere cambiarlos debe depositar nuevos archivos en un depósito separado usando los códigos de acceso de los [*BioProjects* o *BioSamples* preexistentes](#general) y solicitando que se retire el **Run** que tiene los documentos viejos. La solicitud de retiro se puede hacer escribiendo al servicio de atención al cliente de NCBI.
 <br />
 <br />
 
@@ -553,7 +558,7 @@ Luego the que un **Run** se ha cargado, ni su archivos ni los nombres de los arc
 >### Descargar secuencias correspondientes a un código de acceso <a name="downloadingone"></a>
 <br />
 
-Como hemos visto, NCBI permite incluír amplios metadatos cuando se depositan secuencias; pero descargar **todas** las secuencias asociadas a un código de acceso puede dificultarse en este portal.  Para descargar **todas** las secuencias correspondientes a un *BioProject* específico recomendamos el uso del portal del European Bioinformatics Institute como parte del European Molecular Biology Laboratory [**(EMBL-EBI)**](https://external.ink?to=https://www.ebi.ac.uk/). Para ello siga estos pasos:
+Como hemos visto, NCBI permite incluír amplios metadatos cuando se depositan secuencias. Sin embargo descargar **todas** las secuencias asociadas a un código de acceso puede dificultarse en este portal.  Para descargar **todas** las secuencias correspondientes a un *BioProject* específico recomendamos el uso del portal del European Bioinformatics Institute como parte del European Molecular Biology Laboratory [**(EMBL-EBI)**](https://external.ink?to=https://www.ebi.ac.uk/). Para ello siga estos pasos:
 <br />
 <br />
 
@@ -580,7 +585,7 @@ ____
 <br />
 
 ____
-5. Haga click en ***Download All*** si quiere descargar todos los **Experiments (SRR)** asociados a este código de acceso. Si sólo quiere descargar *Experiments* específicos selecciones seleccione los archivos específicos y haga click en ***Download selected files***.
+5. Haga click en ***Download All*** si quiere descargar todos los *Experiments (SRR)* asociados a este código de acceso. Si sólo quiere descargar algunos *Experiments* seleccione los archivos específicos y haga click en ***Download selected files***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/ebi-download-scroll.png">
 <br />
@@ -588,5 +593,6 @@ ____
 	
 >### Descargar secuencias correspondientes a varios códigos de acceso<a name="downloadingmore"></a>
 <br />
+
 Para descargar grandes cantidades de secuencias le recomendamos utilizar el [**SRA Toolkit**](https://external.ink?to=https://github.com/ncbi/sra-tools/wiki).
 
