@@ -147,7 +147,7 @@ El ***BioProject*** representa el proyecto de investigación del cual se origina
 
 <br />
 
-<img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/diagram.png" width=80% height=80%>
+<img src="https://github.com/MariaAlvBla/Dataton-2022/blob/main/First%20time%20upload%20images/diagram.png" width=80% height=80%>
 <br />
 <br />
 
@@ -155,7 +155,7 @@ Dependiendo de sus respuestas en este paso, los siguientes pasos van a seguir un
 
 <br />
 
-<img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/pathway-map.png" width=80% height=80%>
+<img src="https://github.com/MariaAlvBla/Dataton-2022/blob/main/First%20time%20upload%20images/pathway-map.png" width=80% height=80%>
 <br />
 <br />
 
