@@ -534,8 +534,7 @@ ____
 La página de edición del *BioProject* permite lo siguiente:
 <br />
 
-
-- *** Editar (Edit)*** campos que fueron escritos durante el proceso de depósito.
+- ***Editar (Edit)*** campos que fueron escritos durante el proceso de depósito.
 	
 - ***Añadir (Add)*** información que no fue escrita durante el proceso de depósito.
 	
