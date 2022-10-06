@@ -19,9 +19,9 @@ Para facilitar el intercambio de datos, hemos creado dos tutoriales:
 <br />
 
 * [Cómo generar tablas de metadatos compatibles, cuando las secuencias ya han sido sido depositadas en el portal de NCBI,
-pero que se van a incluí en la base de datos local](https://github.com/MariaAlvBla/NCBI-Tutorial/wiki/Submitting-16S-rRNA-gene-sequence-data-to-NCBI's-Sequence-Read-Archives).
+pero que se van a incluí en la base de datos local](https://github.com/MariaAlvBla/Dataton-2022/wiki/Compartir-secuencias-que-ya-han-sido-depositadas-en-el-SRA-de-NCBI).
 
-* [Cómo depositar secuencias al Portal de NCBI](https://github.com/MariaAlvBla/NCBI-Tutorial/wiki/Sharing-data-that-has-already-been-uploaded-to-NCBI's-SRA).
+* [Cómo depositar secuencias al Portal de NCBI](https://github.com/MariaAlvBla/Dataton-2022/wiki/Depositar-datos-de-secuenciaci%C3%B3n-masiva-del-gen-16S-rRNA-al-SRA-de-NCBI).
 
 <br />
 
