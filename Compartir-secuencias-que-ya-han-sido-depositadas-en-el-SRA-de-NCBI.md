@@ -179,7 +179,7 @@ Ahora puede descargar y abir la siguiente tabla personalizada:
 <br />
 <br />
 
-[**Metadata_table_Datathon.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
+[**Metadata_table_Dataton.xlsx**](https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas)
 
 <br />
 Esta tabla incluye los nombres de las columnas de interés que corresponden a columnas en la tabla resumen de NCBI. Por favor transfiera la información de solamente las columnas que aparecen en la tabla personalizada; y contacte al equipo de MICODA si desea añadir columnas extra a la tabla. Antes de añadir los datos, por favor asegurese de haber leído cuidadosamente las instrucciones incluídas en la tabla; y tome en cuenta que algunas de las columnas tienen menús desplegables o requieren un formato específico.
