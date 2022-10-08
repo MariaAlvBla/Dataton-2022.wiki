@@ -201,7 +201,7 @@ Por motivo del Datatón, seleccione ***Uploading a file using Excel format*** y 
 <br />
 <br />
 
-[**MIMARKS.survey.soil.5.0_Dathaton.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
+[**MIMARKS.survey.soil.5.0_Dathaton.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas)
 
 <br />
 
@@ -280,7 +280,7 @@ Por motivo del **Datatón**, seleccione ***Uploading a file using Excel format**
 <br />
 <br />
 
-[**SRA_metadata_Datathon.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Datathon%20tables/)
+[**SRA_metadata_Datathon.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas)
 
 <br />
 
