@@ -141,9 +141,9 @@ Aquí, la persona que está depositando los datos debe incluír su información 
 <br />
 <br />
 
-El ***BioProject*** representa el proyecto de investigación del cual se originan las secuencias. La información que se incluye en el ***BioSample*** provee contexto experimental a las secuencias. Cada metagenoma, tipo de tejido, o tratamiento debe tener su propio *Biosample*; pero las réplicas biológicas y técnicas no son consideradas *BioSamples* únicos. Si las secuencias que va a depositar no están ligadas a ningún depósito previo, seleccione **No** en las categorias del *BioProject* y *BioSample* en este paso. 
+El ***BioProject*** representa el proyecto de investigación del cual se originan las secuencias. La información que se incluye en el ***BioSample*** provee contexto experimental a las secuencias. Cada metagenoma, tipo de tejido, o tratamiento debe tener su propio *Biosample*; pero las réplicas técnicas no son consideradas *BioSamples* únicos. Si las secuencias que va a depositar no están ligadas a ningún depósito previo, seleccione **No** en las categorias del *BioProject* y *BioSample* en este paso. 
 
-*Nota: usualmente cada muestra va a tener su propio *BioSample*. Si no está seguro, es mejor que cada muestra tenga un BioSample separado.*
+*Nota: Usualmente cada muestra va a tener su propio BioSample. Si las muestras son réplicas técnicas, es decir, varias secuencias del mismo ADN, estas forman parte de un mismo Bio Sample. En la mayoría de los casos, si no está seguro, es mejor que cada muestra tenga un BioSample separado.*
 <br />
 
 <img src="https://github.com/MariaAlvBla/Dataton-2022/blob/main/First%20time%20upload%20images/diagram.png" width=80% height=80%>
