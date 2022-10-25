@@ -176,13 +176,19 @@ En la **Public description** provea la información que mejor describe su proyec
 >#### Paso 4. *BioSample type* <a name="biotype"></a>
 <br />
 
-En este paso, va a seleccionar el **Package** que mejor se ajusta al contexto de su Biosample. De acuerdo con el paquete que haya seleccionado, el *Submission Portal* le proporcionará un **attribute table** para [el siguiente paso](#bioattributes) que se ajusta de la mejor manera el contexto de sus *BioSamples*.
+En este paso, normalemente se selecciona el **Package** que mejor se ajusta al contexto de su Biosample. De acuerdo con el paquete que haya seleccionado, el *Submission Portal* le proporcionaría un **attribute table** para [el siguiente paso](#bioattributes).
 
-Por motivo del Datatón, seleccione el paquete ***MIMARKS Survey related***. En el menú desplegable que aparece, seleccione el tipo de muestra que mejor se ajuste a sus datos.
+Por motivo del Datatón, hemos creado una tabla personalizada para homogenizar la forma es que se escriben los valores en las tablas. Nuestra tabla fue creada a partir de una tabla dada por NCBI cuando se seleccionan las opciones que se muestran en la siguiente figura. Primero seleccione el paquete ***MIMARKS Survey related***. Luego, en el menú desplegable, seleccione el tipo de muestra ***soil***.
 
 <br />
 
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/biosample-type-section.png" width=70% height=70%>
+<br />
+<br />
+
+Si sus muestras no provienen de suelos y considera que a nuestra tabla personalizada le faltan algunas categorías necesarias para describir su tipo de muestra, puede seleccionar el *BioSample type* que mejor describe sus muestras. Luego, puede comparar las columnas de la tabla dada por NCBI y las de la tabla personalizada y añadir las columnas que son obligatorias para el Datathon, pero que no están incluídas en la tabla de NCBI. Las columnas obligatorias están marcadas con verde y naranja en nuestra tabla personalizada.
+
+Si hace esto, en las columnas obligatorias, por favor escriba sólo los "valores aceptados" que están especificados en la pestaña de la clave que se encuentra en la tabla personalizada. Por favor escriba los valores exactamente como aparecen en la tabla personalizada. De esta forma es posible mantener un formato homogeneo para todos los datos compartidos durante el Datatón.
 <br />
 <br />
 
