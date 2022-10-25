@@ -211,9 +211,11 @@ Por motivo del Datatón, seleccione ***Uploading a file using Excel format*** y 
 
 <br />
 
-Por favor lea con atención las instrucciones incluídas en el excel antes de llenar la tabla. Nótese que solamente puede subir la versión del archivo de texto delimitado por tabulador ( *tab-delimited text file*) de la hoja de excel llamada **MIMARKS.survey.soil.5.0**.
+Por favor lea con atención las instrucciones incluídas en el excel antes de llenar la tabla. Nótese que solamente puede subir la versión del archivo de texto delimitado por tabulador ( *tab-delimited text file*) de la hoja de excel llamada **MIMARKS.survey.soil.5.0**. Tome en cuenta que al exportar la hoja de excel no es necesario borrar las filas con instrucciones.
 
 El nombre de muestra (**sample_name**) que le dé a cada muestra en la tabla de atributos se utilizará nuevamente en la tabla de metadatos de las secuencias (**SRA metadata table**), para ligar los archivos de las secuencias a sus respectivos metadatos. Los nombres de las muestras deben ser iguales en ambos documentos de Excel para que queden ligados correctamente.
+
+Si quiere incluír sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla MIMARKS.survey.soil.5.0_Dathaton.xlsx que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_MIMARKS.survey.soil.5.0_Dathaton.xlsx". En el correo también debe incluír los nombres completos y los emails de cada autor.
 
 <br />
 
@@ -295,6 +297,8 @@ Por favor lea con detenimiento las intrucciones incluídas en la tabla antes de 
 Cuando se deposita un proyecto, el **SRA Experiment** muestra la combinación única de técnicas que fue utilizada para secuenciar una muestra en particular (p. ej., cada combinación de **library + sequencing strategy + layout + instrument model** representa un experimento diferente). 
 
 *Nota: la mayoría del tiempo todas las muestras dentro de un proyecto se secuencian utilizando las mismas técnicas y por lo tanto pertenecen a un único Experimento. La excepción más común es cuando does regiones de un gen (p. ej., 16S rRNA y ITS) son secuenciadas para el mismo proyecto.*
+
+Si quiere incluír sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla SRA_metadata_Datathon.xlsx que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_SRA_metadata_Datathon.xlsx". En el correo también debe incluír los nombres completos y los emails de cada autor.
 
 <br />
 
