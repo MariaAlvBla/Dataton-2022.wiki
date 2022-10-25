@@ -184,3 +184,5 @@ Ahora puede descargar y abir la siguiente tabla personalizada:
 <br />
 Esta tabla incluye los nombres de las columnas de interés que corresponden a columnas en la tabla resumen de NCBI. Por favor transfiera la información de solamente las columnas que aparecen en la tabla personalizada; y contacte al equipo de MICODA si desea añadir columnas extra a la tabla. Antes de añadir los datos, por favor asegurese de haber leído cuidadosamente las instrucciones incluídas en la tabla; y tome en cuenta que algunas de las columnas tienen menús desplegables o requieren un formato específico.
 
+*Nota: Si desea compartir la información de varios BioProjects, por favor llene tablas separadas para cada BioProject.*
+
