@@ -29,6 +29,10 @@ pero que se van a incluír en la base de datos local](https://github.com/MariaAl
 
 <br />
 
+**Licencia del contenido:** [CC0-1.0](https://github.com/MariaAlvBla/Dataton-2022/blob/main/LICENSE)
+
+<br />
+
 *Contacto del proyecto MICODA:* <contact.micoda@gmail.com>
 
 <br />
