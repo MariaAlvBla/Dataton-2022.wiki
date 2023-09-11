@@ -179,13 +179,13 @@ Ahora puede descargar y abir la siguiente tabla personalizada:
 <br />
 <br />
 
-[**Already_uploaded_Data_Dataton.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas)
+[**Already_uploaded_Data_Dataton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas)
 
 <br />
 
 Esta tabla incluye los nombres de las columnas de interés que corresponden a columnas en la tabla resumen de NCBI. Por favor transfiera la información de solamente las columnas que aparecen en la tabla personalizada; y contacte al equipo de MICODA si desea añadir columnas extra a la tabla. Antes de añadir los datos, por favor asegurese de haber leído cuidadosamente las instrucciones incluídas en la tabla; y tome en cuenta que algunas de las columnas tienen menús desplegables o requieren un formato específico.
 
-Si quiere incluír sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla Already_uploaded_Data_Dataton.xlsx que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_Already_uploaded_Data_Dataton.xlsx". En el correo también debe incluír los nombres completos y los emails de cada autor.
+Si quiere incluír sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla Already_uploaded_Data_Dataton.xlsm que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_Already_uploaded_Data_Dataton.xlsm". En el correo también debe incluír los nombres completos y los emails de cada autor.
 
 *Nota: Si desea compartir la información de varios BioProjects, por favor llene tablas separadas para cada BioProject.*
 
