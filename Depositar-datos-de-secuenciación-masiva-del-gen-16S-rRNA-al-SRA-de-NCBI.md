@@ -207,7 +207,7 @@ Por motivo del Datatón, seleccione ***Uploading a file using Excel format*** y 
 <br />
 <br />
 
-[**MIMARKS.survey.soil.5.0_Dataton.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas)
+[**MIMARKS.survey.soil.5.0_Dataton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas)
 
 <br />
 
@@ -215,7 +215,7 @@ Por favor lea con atención las instrucciones incluídas en el excel antes de ll
 
 El nombre de muestra (**sample_name**) que le dé a cada muestra en la tabla de atributos se utilizará nuevamente en la tabla de metadatos de las secuencias (**SRA metadata table**), para ligar los archivos de las secuencias a sus respectivos metadatos. Los nombres de las muestras deben ser iguales en ambos documentos de Excel para que queden ligados correctamente.
 
-Si quiere incluír sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla MIMARKS.survey.soil.5.0_Dathaton.xlsx que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_MIMARKS.survey.soil.5.0_Dathaton.xlsx". En el correo también debe incluír los nombres completos y los emails de cada autor.
+Si quiere incluír sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla MIMARKS.survey.soil.5.0_Dathaton.xlsm que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_MIMARKS.survey.soil.5.0_Dathaton.xlsm". En el correo también debe incluír los nombres completos y los emails de cada autor.
 
 <br />
 
@@ -251,7 +251,7 @@ Este error puede ocurrir si está intentando depositar secuencias que ya han sid
 Si al nuevo BioProject quiere incluír un *BioSample* que ya existe, y las secuencias vinculadas a este, regrese a la [pestaña *General Info*](#general) y seleccione ***Yes*** a la pregunta *Did you already register BioSamples for this data set?*. El *SRA Submission Wizard* se saltará los pasos del [tipo](#biotype) y [attributos](#bioattributes) del *BioSample*.
 <br />
 
-Si está utilizando la tabla [**SRA_metadata_Dataton.xlsx**, en el paso SRA metadata](#metadata), debe cambiar el nombre de la primera columna de **sample_name** a **biosample_accession**. De esa forma podrá añadir los códigos de acceso de los *BioSamples (SAMN#)* para ligar los archivos de las nuevas secuencias a los *Biosamples* preexistentes, y así incluirlos en el nuevo *BioProject*. 
+Si está utilizando la tabla [**SRA_metadata_Dataton.xlsm**, en el paso SRA metadata](#metadata), debe cambiar el nombre de la primera columna de **sample_name** a **biosample_accession**. De esa forma podrá añadir los códigos de acceso de los *BioSamples (SAMN#)* para ligar los archivos de las nuevas secuencias a los *Biosamples* preexistentes, y así incluirlos en el nuevo *BioProject*. 
 <br />
 <br />
 
@@ -288,7 +288,7 @@ Por motivo del **Datatón**, seleccione ***Uploading a file using Excel format**
 <br />
 <br />
 
-[**SRA_metadata_Dataton.xlsx**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas)
+[**SRA_metadata_Dataton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas)
 
 <br />
 
@@ -298,7 +298,7 @@ Cuando se deposita un proyecto, el **SRA Experiment** muestra la combinación ú
 
 *Nota: la mayoría del tiempo todas las muestras dentro de un proyecto se secuencian utilizando las mismas técnicas y por lo tanto pertenecen a un único Experimento. La excepción más común es cuando does regiones de un gen (p. ej., 16S rRNA y ITS) son secuenciadas para el mismo proyecto.*
 
-Si quiere incluír sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla SRA_metadata_Datathon.xlsx que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_SRA_metadata_Datathon.xlsx". En el correo también debe incluír los nombres completos y los emails de cada autor.
+Si quiere incluír sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla SRA_metadata_Datathon.xlsm que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_SRA_metadata_Datathon.xlsm". En el correo también debe incluír los nombres completos y los emails de cada autor.
 
 <br />
 
@@ -317,9 +317,9 @@ Si quiere incluír sus secuencias en la base de datos de MiCoDa, por favor enví
 
 <br />
 
-Cuando deposite nuevos *BioSamples* durante el [paso *BioSample attributes*](#bioattributes), un nombre específico para cada muestra es asignado en la columna **sample_name** del [archivo **MIMARKS.survey.soil.5.0_Dataton.xlsx**](#bioattributes). En el paso *SRA Metadata*, en la [tabla **SRA_metadata_Dathaton.xlsx**](#metadata), el **sample_name** debe corresponder con el que se le dió al nuevo *BioSample* para ligar correctamente las secuencias a los metadatos.
+Cuando deposite nuevos *BioSamples* durante el [paso *BioSample attributes*](#bioattributes), un nombre específico para cada muestra es asignado en la columna **sample_name** del [archivo **MIMARKS.survey.soil.5.0_Dataton.xlsm**](#bioattributes). En el paso *SRA Metadata*, en la [tabla **SRA_metadata_Dathaton.xlsm**](#metadata), el **sample_name** debe corresponder con el que se le dió al nuevo *BioSample* para ligar correctamente las secuencias a los metadatos.
 
-Si, por otra parte, quiere depositar secuencias a *BioSamples* preexistentes, debe cambiar el nombre de la primera columna del Excel **SRA_metadata_Dathaton.xlsx** de **sample_name** a **biosample_accession**. De esa forma puede añadir los códigos de acceso de *BioSamples* (SAMN#) preexistentes para ligar los nuevos archivos de secuencias a dichos *BioSamples*. Los *BioSamples* preexistentes y las nuevas secuencias también serán parte del nuevo *BioProject*. Cómo encontrar los códigos de acceso de *BioSamples* se explicó en el [paso 4](#errors1).
+Si, por otra parte, quiere depositar secuencias a *BioSamples* preexistentes, debe cambiar el nombre de la primera columna del Excel **SRA_metadata_Dathaton.xlsm** de **sample_name** a **biosample_accession**. De esa forma puede añadir los códigos de acceso de *BioSamples* (SAMN#) preexistentes para ligar los nuevos archivos de secuencias a dichos *BioSamples*. Los *BioSamples* preexistentes y las nuevas secuencias también serán parte del nuevo *BioProject*. Cómo encontrar los códigos de acceso de *BioSamples* se explicó en el [paso 4](#errors1).
 
 <br />
 <br />
