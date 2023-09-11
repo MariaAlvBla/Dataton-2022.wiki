@@ -135,7 +135,7 @@ ____
 <br />
 
 ____
-Alternativamente puede descargar *Runs* **específicos** al seleccionar las casillas correspondientes a los *Runs* de su interés y haciendo click en ***Metadata*** en la opción **Selected**.
+Alternativamente puede descargar *Runs* **específicos** seleccionando las casillas correspondientes a los *Runs* de su interés y haciendo click en ***Metadata*** en la opción **Selected**.
 <br />
 <br />
 
