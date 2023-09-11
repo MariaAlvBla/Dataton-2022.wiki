@@ -101,7 +101,8 @@ ____
 <br />
 <br />
 
-####**Continue a la sección [**Descargar la tabla resumen de un BioProject o un BioSample**](#summary).**
+____
+Continue a la sección [**Descargar la tabla resumen de un BioProject o un BioSample**](#summary).
 <br />
 <br />
 <br />
