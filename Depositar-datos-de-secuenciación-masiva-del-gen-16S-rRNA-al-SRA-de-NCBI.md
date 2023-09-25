@@ -176,7 +176,7 @@ En la **Public description** provea la información que mejor describe su proyec
 >#### Paso 4. *BioSample type* <a name="biotype"></a>
 <br />
 
-En este paso, normalemente se selecciona el **Package** que mejor se ajusta al contexto de su Biosample. De acuerdo con el paquete que haya seleccionado, el *Submission Portal* le proporcionaría un **attribute table** para [el siguiente paso](#bioattributes).
+En este paso, normalmente se selecciona el **Package** que mejor se ajusta al contexto de su Biosample. De acuerdo con el paquete que haya seleccionado, el *Submission Portal* le proporcionaría un **attribute table** para [el siguiente paso](#bioattributes).
 
 Por motivo del Datatón, hemos creado una tabla personalizada para homogenizar la forma es que se escriben los valores en las tablas. Nuestra tabla fue creada a partir de una tabla dada por NCBI cuando se seleccionan las opciones que se muestran en la siguiente figura. Primero seleccione el paquete ***MIMARKS Survey related***. Luego, en el menú desplegable, seleccione el tipo de muestra ***soil***.
 
