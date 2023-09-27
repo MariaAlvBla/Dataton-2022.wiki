@@ -154,7 +154,7 @@ Dependiendo de sus respuestas en este paso, los siguientes pasos van a seguir un
 
 <br />
 
-<img src="https://github.com/MariaAlvBla/Dataton-2022/blob/main/First%20time%20upload%20images/pathway-map.png" width=95% height=95%>
+<img src="https://github.com/MariaAlvBla/Dataton-2022/blob/main/First%20time%20upload%20images/pathway-map-spa.png" width=95% height=95%>
 <br />
 <br />
 
