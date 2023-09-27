@@ -129,7 +129,7 @@ Puede se que en momentos en que está guardando su progreso le aparezcan mensaje
 <br />
 <br />
 
-Aquí, la persona que está depositando los datos debe incluír su información profesional. Recomendamos que use su **e-mail** institucional y que escriba la información de la **institución (institution)** para la que usted trabaja.
+Aquí, la persona que está depositando los datos debe incluir su información profesional. Recomendamos que use su **e-mail** institucional y que escriba la información de la **institución (institution)** para la que usted trabaja.
 
 <br />
 
@@ -169,7 +169,7 @@ La fecha de lanzamiento (**release date**) por defecto es inmediatamente luego d
 <br />
 <br />
 
-En la **Public description** provea la información que mejor describe su proyecto; esta luego se mostrará como la descripción pública de su *BioProject*. Si tiene un resumen de artículo (**abstract**) o un resumen de su proyecto de investigación, debería incluírlo aquí. También recomendamos que en el **URL** añada el enlace DOI de cualquiera de sus publicaciones que esté relacionada con estas secuencias. 
+En la **Public description** provea la información que mejor describe su proyecto; esta luego se mostrará como la descripción pública de su *BioProject*. Si tiene un resumen de artículo (**abstract**) o un resumen de su proyecto de investigación, debería incluirlo aquí. También recomendamos que en el **URL** añada el enlace DOI de cualquiera de sus publicaciones que esté relacionada con estas secuencias. 
 <br />
 <br />
 
@@ -215,7 +215,7 @@ Por favor lea con atención las instrucciones incluídas en el excel antes de ll
 
 El nombre de muestra (**sample_name**) que le dé a cada muestra en la tabla de atributos se utilizará nuevamente en la tabla de metadatos de las secuencias (**SRA metadata table**), para ligar los archivos de las secuencias a sus respectivos metadatos. Los nombres de las muestras deben ser iguales en ambos documentos de Excel para que queden ligados correctamente.
 
-Si quiere incluír sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla MIMARKS.survey.soil.5.0_Dathaton.xlsm que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_MIMARKS.survey.soil.5.0_Dathaton.xlsm". En el correo también debe incluír los nombres completos y los emails de cada autor.
+Si quiere incluir sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla MIMARKS.survey.soil.5.0_Dathaton.xlsm que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_MIMARKS.survey.soil.5.0_Dathaton.xlsm". En el correo también debe incluir los nombres completos y los emails de cada autor.
 
 <br />
 
@@ -248,10 +248,10 @@ Este error puede ocurrir si está intentando depositar secuencias que ya han sid
 
 **Solución**
 
-Si al nuevo BioProject quiere incluír un *BioSample* que ya existe, y las secuencias vinculadas a este, regrese a la [pestaña *General Info*](#general) y seleccione ***Yes*** a la pregunta *Did you already register BioSamples for this data set?*. El *SRA Submission Wizard* se saltará los pasos del [tipo](#biotype) y [attributos](#bioattributes) del *BioSample*.
+Si al nuevo BioProject quiere incluir un *BioSample* que ya existe, y las secuencias vinculadas a este, regrese a la [pestaña *General Info*](#general) y seleccione ***Yes*** a la pregunta *Did you already register BioSamples for this data set?*. El *SRA Submission Wizard* se saltará los pasos del [tipo](#biotype) y [attributos](#bioattributes) del *BioSample*.
 <br />
 
-Si está utilizando la tabla [**SRA_metadata_Dataton.xlsm**, en el paso SRA metadata](#metadata), debe cambiar el nombre de la primera columna de **sample_name** a **biosample_accession**. De esa forma podrá añadir los códigos de acceso de los *BioSamples (SAMN#)* para ligar los archivos de las nuevas secuencias a los *Biosamples* preexistentes, y así incluirlos en el nuevo *BioProject*. 
+En el caso de que quiera ligar nuevas secuencias a BioSamples previamente depositados, [en el paso SRA metadata](#metadata), debe utilizar la tabla [**SRA_metadata_Dataton_ES_previous biosamples.xlsm**](https://github.com/MariaAlvBla/Dataton-2022/blob/main/Tablas/Already%20uploaded%20BioSamples/SRA_metadata_Dataton_ES_previous%20biosamples.xlsm). En esta tabla, se deben agregar los códigos de acceso de los *BioSamples (SAMN#)* a la columna **biosample_accession** para ligar los archivos de las nuevas secuencias a los *Biosamples* preexistentes, y así incluirlos en el nuevo *BioProject*.
 <br />
 <br />
 
@@ -298,7 +298,7 @@ Cuando se deposita un proyecto, el **SRA Experiment** muestra la combinación ú
 
 *Nota: la mayoría del tiempo todas las muestras dentro de un proyecto se secuencian utilizando las mismas técnicas y por lo tanto pertenecen a un único Experimento. La excepción más común es cuando does regiones de un gen (p. ej., 16S rRNA y ITS) son secuenciadas para el mismo proyecto.*
 
-Si quiere incluír sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla SRA_metadata_Datathon.xlsm que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_SRA_metadata_Datathon.xlsm". En el correo también debe incluír los nombres completos y los emails de cada autor.
+Si quiere incluir sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla SRA_metadata_Datathon.xlsm que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_SRA_metadata_Datathon.xlsm". En el correo también debe incluir los nombres completos y los emails de cada autor.
 
 <br />
 
@@ -307,7 +307,7 @@ Si quiere incluír sus secuencias en la base de datos de MiCoDa, por favor enví
 
 - Archivos de datos de extremos emparejados (*paired-end*), tanto hacia adelante (*forward*) como inversos, (*reverse*) deben colocarse juntos en la misma leída (**Run**) para que los dos archivos se procesen correctamente como una sola leída. Esto se logra colocando el archivo hacia adelante y el inverso en la misma fila de la hoja de Excel. Todos los archivos que hayan sido registrados bajo un mismo **Run** se combinarán para formar un solo **sra archive file**. Por lo tanto, archivos de diferentes muestras o experimentos no debería agruparse en el mismo **Run**.
 
-- El nombre de el(los) archivo(s) para los **Experiments** no deben incluír ninguna información sensible porque aparecerán publicamente en la nube the Google y AWS.
+- El nombre de el(los) archivo(s) para los **Experiments** no deben incluir ninguna información sensible porque aparecerán publicamente en la nube the Google y AWS.
 
 - Evite depositar archivos duplicados porque el portal no lo permite y dichos archivos pueden ser borrados sin previo aviso.
 
@@ -363,7 +363,7 @@ Ha subido archivos que no están indicados en su excel *SRA Metadata*.
 
 **Solución**
 
-Si no pretende incluír estos archivos un este depósito, haga click en **Continue**. Todos los archivos que no estén en la lista del *SRA Metadata* serán ignorados. Si, por otro lado, quiere incluír estos archivos, regrese al [paso *SRA Metadata*](#metadata) y corrija o agregue los nombres de los archivos que no fueron reconocidos.
+Si no pretende incluir estos archivos un este depósito, haga click en **Continue**. Todos los archivos que no estén en la lista del *SRA Metadata* serán ignorados. Si, por otro lado, quiere incluir estos archivos, regrese al [paso *SRA Metadata*](#metadata) y corrija o agregue los nombres de los archivos que no fueron reconocidos.
 
 <br />
 
@@ -570,7 +570,7 @@ Luego de que un **Run** se ha cargado, ni los archivos ni los nombres de los arc
 >### Descargar secuencias correspondientes a un código de acceso <a name="downloadingone"></a>
 <br />
 
-Como hemos visto, NCBI permite incluír amplios metadatos cuando se depositan secuencias. Sin embargo descargar **todas** las secuencias asociadas a un código de acceso puede dificultarse en este portal.  Para descargar **todas** las secuencias correspondientes a un *BioProject* específico recomendamos el uso del portal del European Bioinformatics Institute como parte del European Molecular Biology Laboratory [**(EMBL-EBI)**](https://external.ink?to=https://www.ebi.ac.uk/). Para ello siga estos pasos:
+Como hemos visto, NCBI permite incluir amplios metadatos cuando se depositan secuencias. Sin embargo descargar **todas** las secuencias asociadas a un código de acceso puede dificultarse en este portal.  Para descargar **todas** las secuencias correspondientes a un *BioProject* específico recomendamos el uso del portal del European Bioinformatics Institute como parte del European Molecular Biology Laboratory [**(EMBL-EBI)**](https://external.ink?to=https://www.ebi.ac.uk/). Para ello siga estos pasos:
 <br />
 <br />
 
