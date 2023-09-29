@@ -181,7 +181,7 @@ Ahora puede descargar y abir la siguiente tabla personalizada:
 <br />
 <br />
 
-[**Already_uploaded_Data_Dataton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas)
+[**Already_uploaded_Data_Dataton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas) *Esta tabla contiene Macros de Excel, y para que funcionen, deben ser habilitados manualmente. Para ello, antes de abrir la tabla, abra las **Propiedades** del archivo, y en la pestaña **General**, en la sección **Seguridad**, marque la casilla **Desbloquear**.
 
 <br />
 
