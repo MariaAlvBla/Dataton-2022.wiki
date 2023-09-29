@@ -207,7 +207,7 @@ Por motivo del Datatón, seleccione ***Uploading a file using Excel format*** y 
 <br />
 <br />
 
-[**MIMARKS.survey.soil.5.0_Dataton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas)
+[**MIMARKS.survey.soil.5.0_Dataton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas) *Esta tabla contiene Macros de Excel, y para que funcionen, deben ser habilitados manualmente. Para ello, antes de abrir la tabla, abra las **Propiedades** del archivo, y en la pestaña **General**, en la sección **Seguridad**, marque la casilla **Desbloquear**.
 
 <br />
 
@@ -251,7 +251,7 @@ Este error puede ocurrir si está intentando depositar secuencias que ya han sid
 Si quiere incluir un *BioSample* que ya existe al nuevo BioProject, y las secuencias vinculadas a este, regrese a la [pestaña *General Info*](#general) y seleccione ***Yes*** a la pregunta *Did you already register BioSamples for this data set?*. El *SRA Submission Wizard* se saltará los pasos del [tipo](#biotype) y [attributos](#bioattributes) del *BioSample*.
 <br />
 
-En el caso de que quiera depositar nuevas secuencias a *BioSamples* previamente depositados, [en el paso SRA metadata](#metadata), debe utilizar la tabla [**SRA_metadata_Dataton_ES_previous biosamples.xlsm**](https://github.com/MariaAlvBla/Dataton-2022/blob/main/Tablas/Already%20uploaded%20BioSamples/SRA_metadata_Dataton_ES_previous%20biosamples.xlsm). En esta tabla, se deben agregar los códigos de acceso de los *BioSamples (SAMN#)* a la columna **biosample_accession** para ligar los archivos de las nuevas secuencias a los *Biosamples* preexistentes, y así incluirlos en el nuevo *BioProject*.
+En el caso de que quiera depositar nuevas secuencias a *BioSamples* previamente depositados, [en el paso SRA metadata](#metadata), debe utilizar la tabla [**SRA_metadata_Dataton_ES_previous biosamples.xlsm**](https://github.com/MariaAlvBla/Dataton-2022/blob/main/Tablas/Already%20uploaded%20BioSamples/SRA_metadata_Dataton_ES_previous%20biosamples.xlsm). En esta tabla, se deben agregar los códigos de acceso de los *BioSamples (SAMN#)* a la columna **biosample_accession** para ligar los archivos de las nuevas secuencias a los *Biosamples* preexistentes, y así incluirlos en el nuevo *BioProject*. *Esta tabla contiene Macros de Excel, y para que funcionen, deben ser habilitados manualmente. Para ello, antes de abrir la tabla, abra las **Propiedades** del archivo, y en la pestaña **General**, en la sección **Seguridad**, marque la casilla **Desbloquear**.
 <br />
 <br />
 
@@ -288,7 +288,7 @@ Por motivo del **Datatón**, seleccione ***Uploading a file using Excel format**
 <br />
 <br />
 
-[**SRA_metadata_Dataton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas)
+[**SRA_metadata_Dataton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas) *Esta tabla contiene Macros de Excel, y para que funcionen, deben ser habilitados manualmente. Para ello, antes de abrir la tabla, abra las **Propiedades** del archivo, y en la pestaña **General**, en la sección **Seguridad**, marque la casilla **Desbloquear**.
 
 <br />
 
