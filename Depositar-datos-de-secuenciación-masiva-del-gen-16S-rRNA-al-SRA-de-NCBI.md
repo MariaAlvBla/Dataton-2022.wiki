@@ -188,7 +188,7 @@ Por motivo del Datatón, hemos creado una tabla personalizada para homogenizar l
 
 Si sus muestras no provienen de suelos y considera que a nuestra tabla personalizada le faltan algunas categorías necesarias para describir su tipo de muestra, puede seleccionar el *BioSample type* que mejor describe sus muestras. Luego, puede comparar las columnas de la tabla dada por NCBI y las de la tabla personalizada y añadir las columnas que son obligatorias para el Datathon, pero que no están incluídas en la tabla de NCBI. Las columnas obligatorias están marcadas con verde y naranja en nuestra tabla personalizada.
 
-Si hace esto, en las columnas obligatorias, por favor escriba sólo los "valores aceptados" que están especificados en la pestaña de la clave que se encuentra en la tabla personalizada. Por favor escriba los valores exactamente como aparecen en la tabla personalizada. De esta forma es posible mantener un formato homogeneo para todos los datos compartidos durante el Datatón.
+Si hace esto, en las columnas obligatorias, por favor escriba sólo los "valores aceptados" que están especificados en la pestaña de la clave que se encuentra en la tabla personalizada. Asegúrese de escribir los valores exactamente como aparecen en la tabla personalizada. De esta forma es posible mantener un formato homogeneo para todos los datos compartidos durante el Datatón.
 <br />
 <br />
 
@@ -211,11 +211,11 @@ Por motivo del Datatón, seleccione ***Uploading a file using Excel format*** y 
 
 <br />
 
-Por favor lea con atención las instrucciones incluídas en el excel antes de llenar la tabla. Nótese que solamente puede subir la versión del archivo de texto delimitado por tabulador ( *tab-delimited text file*) de la hoja de excel llamada **MIMARKS.survey.soil.5.0**. Tome en cuenta que al exportar la hoja de excel no es necesario borrar las filas con instrucciones.
+Por favor lea con atención las instrucciones incluídas en el excel antes de llenar la tabla. Nótese que para subir la tabla NCBI, debe borrar la hoja llamada _"Clave"_, y guardar el archivo en formato **.xlsx**. Tome en cuenta que al exportar la hoja de excel no es necesario borrar las filas con instrucciones.
 
 El nombre de muestra (**sample_name**) que le dé a cada muestra en la tabla de atributos se utilizará nuevamente en la tabla de metadatos de las secuencias (**SRA metadata table**), para ligar los archivos de las secuencias a sus respectivos metadatos. Los nombres de las muestras deben ser iguales en ambos documentos de Excel para que queden ligados correctamente.
 
-Si quiere incluir sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla MIMARKS.survey.soil.5.0_Dathaton.xlsm que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_MIMARKS.survey.soil.5.0_Dathaton.xlsm". En el correo también debe incluir los nombres completos y los emails de cada autor.
+Si quiere incluir sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla MIMARKS.survey.soil.5.0_Dathaton.xlsm que completó para este depósito a contact.micoda@gmail.com. Antes de enviarlo, modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_MIMARKS.survey.soil.5.0_Dathaton.xlsm". En el correo también debe incluir los nombres completos y los emails de cada autor.
 
 <br />
 
@@ -233,11 +233,11 @@ Este error ocurre cuando, luego de haber completado la tabla de atributos, las m
 
 **Solución**
 
-Asegúrse de que el valor combinado de todos los atributos sea  único para cada muestra biológica. Note que el nombre de la muestra (**sample name**), título de la muestra (**sample title**), y la descripción (**description**) no se utilizan para el chequeo automático de si los atributos de las muestras son distinguibles. Si este problema ocurre porque se trata de réplicas biológicas, por favor incluya un columna llamada *replicates* y asígnele códigos diferentes a cada réplica.
+Asegúrse de que el valor combinado de todos los atributos sea único para cada muestra biológica. Note que el nombre de la muestra (**sample name**), título de la muestra (**sample title**), y la descripción (**description**) no se utilizan para el chequeo automático de si los atributos de las muestras son distinguibles. De ser necesario, puede agregar columnas nuevas que le permitan diferencias las muestras. Si este problema ocurre porque se trata de réplicas biológicas, por favor incluya un columna llamada *replicates* y asígnele códigos diferentes a cada réplica. Si, por el contrario, se trata de réplicas técnicas, estas van en un solo BioSample y las réplicas se colocan en una misma fila de la tabla que se utiliza [en el paso SRA metadata](#metadata).
 
 <br />
 
-***Error: Multiple BioSamples cannot have identical attributes***
+***Error: These samples have the same Sample Names and identical attributes***
 
 <br />
 
@@ -248,10 +248,7 @@ Este error puede ocurrir si está intentando depositar secuencias que ya han sid
 
 **Solución**
 
-Si quiere incluir un *BioSample* que ya existe al nuevo BioProject, y las secuencias vinculadas a este, regrese a la [pestaña *General Info*](#general) y seleccione ***Yes*** a la pregunta *Did you already register BioSamples for this data set?*. El *SRA Submission Wizard* se saltará los pasos del [tipo](#biotype) y [attributos](#bioattributes) del *BioSample*.
-<br />
-
-En el caso de que quiera depositar nuevas secuencias a *BioSamples* previamente depositados, [en el paso SRA metadata](#metadata), debe utilizar la tabla [**SRA_metadata_Dataton_ES_previous biosamples.xlsm**](https://github.com/MariaAlvBla/Dataton-2022/blob/main/Tablas/Already%20uploaded%20BioSamples/SRA_metadata_Dataton_ES_previous%20biosamples.xlsm). En esta tabla, se deben agregar los códigos de acceso de los *BioSamples (SAMN#)* a la columna **biosample_accession** para ligar los archivos de las nuevas secuencias a los *Biosamples* preexistentes, y así incluirlos en el nuevo *BioProject*. *Esta tabla contiene Macros de Excel, y para que funcionen, deben ser habilitados manualmente. Para ello, antes de abrir la tabla, abra las **Propiedades** del archivo, y en la pestaña **General**, en la sección **Seguridad**, marque la casilla **Desbloquear**.
+En el caso de que quiera depositar nuevas secuencias a *BioSamples* previamente depositados, regrese a la [pestaña *General Info*](#general) y seleccione _Yes_ a la pregunta _Did you already register BioSamples for this data set?_. El *SRA Submission Wizard* se saltará los pasos del [tipo](#biotype) y [attributos](#bioattributes) del *BioSample*. [En el paso SRA metadata](#metadata), debe utilizar la tabla [**SRA_metadata_Dataton_ES_previous biosamples.xlsm**](https://github.com/MariaAlvBla/Dataton-2022/blob/main/Tablas/Already%20uploaded%20BioSamples/SRA_metadata_Dataton_ES_previous%20biosamples.xlsm). Allí se agregan los códigos de acceso de los *BioSamples (SAMN#)* a la columna **biosample_accession** para ligar los archivos de las nuevas secuencias a los *Biosamples* preexistentes. *Esta tabla contiene Macros de Excel, y para que funcionen, deben ser habilitados manualmente. Para ello, antes de abrir la tabla, abra las **Propiedades** del archivo, y en la pestaña **General**, en la sección **Seguridad**, marque la casilla **Desbloquear**.
 <br />
 <br />
 
@@ -289,16 +286,15 @@ Por motivo del **Datatón**, seleccione ***Uploading a file using Excel format**
 <br />
 
 [**SRA_metadata_Dataton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas) *Esta tabla contiene Macros de Excel, y para que funcionen, deben ser habilitados manualmente. Para ello, antes de abrir la tabla, abra las **Propiedades** del archivo, y en la pestaña **General**, en la sección **Seguridad**, marque la casilla **Desbloquear**.
-
 <br />
 
-Por favor lea con detenimiento las intrucciones incluídas en la tabla antes de llenar los valores. Nótese que solamente puede subir la versión del archivo de texto delimitado por tabulador (o *tab-delimited text file*) de la hoja de excel llamada **SRA data**.
+Por favor lea con detenimiento las intrucciones incluídas en la tabla antes de llenar los valores. Nótese que solamente puede subir la versión del archivo de texto delimitado por tabulador (o *tab-delimited text file*) de la hoja de excel llamada **SRA data**. Si esto no funciona, puede intentar subir el documento de Excel tras haber borrado las hojas que no son **SRA data** y haber guardado el archivo como xslx. 
 
-Cuando se deposita un proyecto, el **SRA Experiment** muestra la combinación única de técnicas que fue utilizada para secuenciar una muestra en particular (p. ej., cada combinación de **library + sequencing strategy + layout + instrument model** representa un experimento diferente). 
+Cuando se deposita un proyecto, el **SRA Experiment** muestra la combinación única de técnicas que fue utilizada para secuenciar una muestra en particular (p. ej., cada combinación de **library + sequencing strategy + layout + instrument model** representa un experimento diferente). Si dos de sus secuencies tienen valores exactamente iguales en estas columnas, es una clara indicación de que son réplicas técnicas y deben ir en una misma fila.
 
 *Nota: la mayoría del tiempo todas las muestras dentro de un proyecto se secuencian utilizando las mismas técnicas y por lo tanto pertenecen a un único Experimento. La excepción más común es cuando dos regiones de un gen (p. ej., 16S rRNA y ITS) son secuenciadas para el mismo proyecto.*
 
-Si quiere incluir sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla SRA_metadata_Datathon.xlsm que completó para este depósito a contact.micoda@gmail.com. Por favor modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_SRA_metadata_Datathon.xlsm". En el correo también debe incluir los nombres completos y los emails de cada autor.
+Si quiere incluir sus secuencias en la base de datos de MiCoDa, por favor envíe la tabla que tabla SRA_metadata_Datathon.xlsm que completó para este depósito a contact.micoda@gmail.com. Antes de enviarla, modifique el nombre de la tabla de forma que incluya los apellidos de los primeros tres autores de los datos; de esta forma "Apellido autor 1_Apellido autor 2_Apellido autor 3_SRA_metadata_Datathon.xlsm". En el correo también debe incluir los nombres completos y los emails de cada autor.
 
 <br />
 
