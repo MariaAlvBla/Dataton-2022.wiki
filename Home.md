@@ -9,7 +9,7 @@ Su propósito es:
 <br />
 
 1. Facilitar la adecuada deposición y almacenamiento de datos y metadatos de secuenciación masiva del
-gen 16S rRNA en el "Sequence Read Archives (SRA)" del National Center for Biotechnology Information (NCBI).
+gen 16S rRNA y las regiones ITS en el "Sequence Read Archives (SRA)" del National Center for Biotechnology Information (NCBI).
 
 2. La creación de bases de datos locales de microbiotas para su reuso a escala global. 
 
