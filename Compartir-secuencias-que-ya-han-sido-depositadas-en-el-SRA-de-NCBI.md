@@ -23,7 +23,7 @@ Para el Datatón hemos creado una tabla personalizada que tiene una nomenclatura
 >## Acceder los metadatos asociados a un BioProject <a name="accessing"></a>
 <br />
 
-Para acceder a las secuencias de, ya sea, un *BioProject* completo o un *BioSample* específico dentro de un *BioProject*, siempre es necesario accede primero al *BioProject*. Desde el *BioProject* se puede escoger si se accesan todos los **Experiments** de, ya sea, el *BioProject* o el *BioSample*. Esto se explicará con más detenimiento luego. Si ya sabe cómo accesar a un *Experiment*, salte a ([**descargar la tabla resumen**](#summary)).
+Para acceder a las secuencias de, ya sea, un *BioProject* completo o un *BioSample* específico dentro de un *BioProject*, siempre es necesario acceder primero al *BioProject*. Desde el *BioProject* se puede escoger si se accesan todos los **Experiments** de, ya sea, el *BioProject* o el *BioSample*. Esto se explicará con más detenimiento luego. Si ya sabe cómo accesar a un *Experiment*, salte a ([**descargar la tabla resumen**](#summary)).
 
 Acceder las secuencias asociadas a un *BioProject* puede realizarse de dos maneras: 1) [**si recuerda el código de acceso**](#searching) y 2) [**si no recuerda el código de acceso**](#tracking). Por favor seleccione la opción que mejor aplique a usted. 
 <br />
