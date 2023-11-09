@@ -144,7 +144,7 @@ Aquí, la persona que está depositando los datos debe incluir su información p
 <br />
 <br />
 
-El ***BioProject*** representa el proyecto de investigación del cual se originan las secuencias. La información que se incluye en el ***BioSample*** provee contexto experimental a las secuencias. Cada metagenoma, tipo de tejido, o tratamiento debe tener su propio *Biosample*; pero las réplicas técnicas no son consideradas *BioSamples* únicos. Si las secuencias que va a depositar no están ligadas a ningún depósito previo, seleccione **No** en las categorias del *BioProject* y *BioSample* en este paso. 
+El ***BioProject*** representa el proyecto de investigación del cual se originan las secuencias. La información que se incluye en el ***BioSample*** provee contexto experimental a las secuencias. Cada metagenoma, tipo de tejido, o tratamiento debe tener su propio *Biosample*; pero las réplicas técnicas no son consideradas *BioSamples* únicos. Si las secuencias que va a depositar no están ligadas a ningún depósito previo, seleccione **No** en las categorías del *BioProject* y *BioSample* en este paso. 
 
 *Nota: Usualmente cada muestra va a tener su propio BioSample. Si las muestras son réplicas técnicas, es decir, varias secuencias del mismo ADN, estas forman parte de un mismo BioSample. En la mayoría de los casos, si no está seguro, es mejor que cada muestra tenga un BioSample separado.*
 <br />
@@ -161,7 +161,7 @@ Dependiendo de sus respuestas en este paso, los siguientes pasos van a seguir un
 <br />
 <br />
 
-La fecha de lanzamiento (**release date**) por defecto es inmediatamente luego del procesamiento de las muestras (**Release immediately following processing**), pero puede seleccionar un fecha específica para publicar los datos. Si no sabe la fecha exacta puede cambiarla aún luego de haber terminado el proceso de depósito, haciendo click en la pestaña [***Manage tab*** en el *Submission Portal*](#changing).
+La fecha de lanzamiento (**release date**) por defecto es inmediatamente luego del procesamiento de las muestras (**Release immediately following processing**), pero puede seleccionar una fecha específica para publicar los datos. Si no sabe la fecha exacta puede cambiarla aún luego de haber terminado el proceso de depósito, haciendo click en la pestaña [***Manage tab*** en el *Submission Portal*](#changing).
 <br />
 <br />
 
@@ -189,9 +189,9 @@ Por motivo del Datatón, hemos creado una tabla personalizada para homogenizar l
 <br />
 <br />
 
-Si sus muestras no provienen de suelos y considera que a nuestra tabla personalizada le faltan algunas categorías necesarias para describir su tipo de muestra, puede seleccionar el *BioSample type* que mejor describe sus muestras. Luego, puede comparar las columnas de la tabla dada por NCBI y las de la tabla personalizada y añadir las columnas que son obligatorias para el Datathon, pero que no están incluídas en la tabla de NCBI. Las columnas obligatorias están marcadas con verde y naranja en nuestra tabla personalizada.
+Si sus muestras no provienen de suelos y considera que a nuestra tabla personalizada le faltan algunas categorías necesarias para describir su tipo de muestra, puede seleccionar el *BioSample type* que mejor describe sus muestras. Luego, puede comparar las columnas de la tabla dada por NCBI y las de la tabla personalizada y añadir las columnas que son obligatorias para el Datathon, pero que no están incluidas en la tabla de NCBI. Las columnas obligatorias están marcadas con verde y naranja en nuestra tabla personalizada.
 
-Si hace esto, en las columnas obligatorias, por favor escriba sólo los "valores aceptados" que están especificados en la pestaña de la clave que se encuentra en la tabla personalizada. Asegúrese de escribir los valores exactamente como aparecen en la tabla personalizada. De esta forma es posible mantener un formato homogeneo para todos los datos compartidos durante el Datatón.
+Si hace esto, en las columnas obligatorias, por favor escriba sólo los "valores aceptados" que están especificados en la pestaña de la clave que se encuentra en la tabla personalizada. Asegúrese de escribir los valores exactamente como aparecen en la tabla personalizada. De esta forma es posible mantener un formato homogéneo para todos los datos compartidos durante el Datatón.
 <br />
 <br />
 
@@ -214,7 +214,7 @@ Por motivo del Datatón, seleccione ***Uploading a file using Excel format*** y 
 
 <br />
 
-Por favor lea con atención las instrucciones incluídas en el excel antes de llenar la tabla. Nótese que para subir la tabla NCBI, debe borrar la hoja llamada _"Clave"_, y guardar el archivo en formato **.xlsx**. Tome en cuenta que al exportar la hoja de excel no es necesario borrar las filas con instrucciones.
+Por favor lea con atención las instrucciones incluidas en el Excel antes de llenar la tabla. Nótese que para subir la tabla NCBI, debe borrar la hoja llamada _"Clave"_, y guardar el archivo en formato **.xlsx**. Tome en cuenta que al exportar la hoja de Excel no es necesario borrar las filas con instrucciones.
 
 El nombre de muestra (**sample_name**) que le dé a cada muestra en la tabla de atributos se utilizará nuevamente en la tabla de metadatos de las secuencias (**SRA metadata table**), para ligar los archivos de las secuencias a sus respectivos metadatos. Los nombres de las muestras deben ser iguales en ambos documentos de Excel para que queden ligados correctamente.
 
@@ -236,7 +236,7 @@ Este error ocurre cuando, luego de haber completado la tabla de atributos, las m
 
 **Solución**
 
-Asegúrse de que el valor combinado de todos los atributos sea único para cada muestra biológica. Note que el nombre de la muestra (**sample name**), título de la muestra (**sample title**), y la descripción (**description**) no se utilizan para el chequeo automático de si los atributos de las muestras son distinguibles. De ser necesario, puede agregar columnas nuevas que le permitan diferencias las muestras. Si este problema ocurre porque se trata de réplicas biológicas, por favor incluya un columna llamada *replicates* y asígnele códigos diferentes a cada réplica. Si, por el contrario, se trata de réplicas técnicas, estas van en un solo BioSample y las réplicas se colocan en una misma fila de la tabla que se utiliza [en el paso SRA metadata](#metadata).
+Asegúrese de que el valor combinado de todos los atributos sea único para cada muestra biológica. Note que el nombre de la muestra (**sample name**), título de la muestra (**sample title**), y la descripción (**description**) no se utilizan para el chequeo automático de si los atributos de las muestras son distinguibles. De ser necesario, puede agregar columnas nuevas que le permitan diferencias las muestras. Si este problema ocurre porque se trata de réplicas biológicas, por favor incluya una columna llamada *replicates* y asígnele códigos diferentes a cada réplica. Si, por el contrario, se trata de réplicas técnicas, estas van en un solo BioSample y las réplicas se colocan en una misma fila de la tabla que se utiliza [en el paso SRA metadata](#metadata).
 
 <br />
 
@@ -276,7 +276,7 @@ ____
 >#### Paso 6. SRA Metadata<a name="metadata"></a>
 <br />
 
-La *SRA metadata* describe los aspectos técnicos de cada experimento de secuenciación: la librerías de secuenciación, las técnicas de preparación y los nombres de los archivos.
+La *SRA metadata* describe los aspectos técnicos de cada experimento de secuenciación: las librerías de secuenciación, las técnicas de preparación y los nombres de los archivos.
 
 <br />
 
@@ -284,14 +284,14 @@ La *SRA metadata* describe los aspectos técnicos de cada experimento de secuenc
 <br />
 <br />
 
-Por motivo del **Datatón**, seleccione ***Uploading a file using Excel format*** y use la siguiente tabla de excel personalizada:
+Por motivo del **Datatón**, seleccione ***Uploading a file using Excel format*** y use la siguiente tabla de Excel personalizada:
 <br />
 <br />
 
 [**SRA_metadata_Dataton.xlsm**](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/tree/main/Tablas) *Esta tabla contiene Macros de Excel, y para que funcionen, deben ser habilitados manualmente. Para ello, antes de abrir la tabla, abra las **Propiedades** del archivo, y en la pestaña **General**, en la sección **Seguridad**, marque la casilla **Desbloquear**.
 <br />
 
-Por favor lea con detenimiento las intrucciones incluídas en la tabla antes de llenar los valores. Nótese que solamente puede subir la versión del archivo de texto delimitado por tabulador (o *tab-delimited text file*) de la hoja de excel llamada **SRA data**. Si esto no funciona, puede intentar subir el documento de Excel tras haber borrado las hojas que no son **SRA data** y haber guardado el archivo como xslx. 
+Por favor lea con detenimiento las instrucciones incluidas en la tabla antes de llenar los valores. Nótese que solamente puede subir la versión del archivo de texto delimitado por tabulador (o *tab-delimited text file*) de la hoja de Excel llamada **SRA data**. Si esto no funciona, puede intentar subir el documento de Excel tras haber borrado las hojas que no son **SRA data** y haber guardado el archivo como xslx. 
 
 Cuando se deposita un proyecto, el **SRA Experiment** muestra la combinación única de técnicas que fue utilizada para secuenciar una muestra en particular (p. ej., cada combinación de **library + sequencing strategy + layout + instrument model** representa un experimento diferente). Si dos de sus secuencies tienen valores exactamente iguales en estas columnas, es una clara indicación de que son réplicas técnicas y deben ir en una misma fila.
 
@@ -306,7 +306,7 @@ Si quiere incluir sus secuencias en la base de datos de MiCoDa, por favor envíe
 
 - Archivos de datos de extremos emparejados (*paired-end*), tanto hacia adelante (*forward*) como inversos, (*reverse*) deben colocarse juntos en la misma leída (**Run**) para que los dos archivos se procesen correctamente como una sola leída. Esto se logra colocando el archivo hacia adelante y el inverso en la misma fila de la hoja de Excel. Todos los archivos que hayan sido registrados bajo un mismo **Run** se combinarán para formar un solo **sra archive file**. Por lo tanto, archivos de diferentes muestras o experimentos no debería agruparse en el mismo **Run**.
 
-- El nombre de el(los) archivo(s) para los **Experiments** no deben incluir ninguna información sensible porque aparecerán publicamente en la nube the Google y AWS.
+- El nombre del(los) archivo(s) para los **Experiments** no deben incluir ninguna información sensible porque aparecerán públicamente en la nube the Google y AWS.
 
 - Evite depositar archivos duplicados porque el portal no lo permite y dichos archivos pueden ser borrados sin previo aviso.
 
@@ -316,7 +316,7 @@ Si quiere incluir sus secuencias en la base de datos de MiCoDa, por favor envíe
 
 <br />
 
-Cuando deposite nuevos *BioSamples* durante el [paso *BioSample attributes*](#bioattributes), un nombre específico para cada muestra es asignado en la columna **sample_name** del [archivo **MIMARKS.survey.soil.5.0_Dataton.xlsm**](#bioattributes). En el paso *SRA Metadata*, en la [tabla **SRA_metadata_Dathaton.xlsm**](#metadata), el **sample_name** debe corresponder con el que se le dió al nuevo *BioSample* para ligar correctamente las secuencias a los metadatos.
+Cuando deposite nuevos *BioSamples* durante el [paso *BioSample attributes*](#bioattributes), un nombre específico para cada muestra es asignado en la columna **sample_name** del [archivo **MIMARKS.survey.soil.5.0_Dataton.xlsm**](#bioattributes). En el paso *SRA Metadata*, en la [tabla **SRA_metadata_Dathaton.xlsm**](#metadata), el **sample_name** debe corresponder con el que se le dio al nuevo *BioSample* para ligar correctamente las secuencias a los metadatos.
 
 Si, por otra parte, quiere depositar secuencias a *BioSamples* preexistentes, [en el paso SRA metadata](#metadata), debe utilizar la tabla [SRA_metadata_Dataton_ES_previous biosamples.xlsm](https://external.ink?to=https://github.com/MariaAlvBla/Dataton-2022/blob/main/Tablas/Already%20uploaded%20BioSamples/SRA_metadata_Dataton_ES_previous%20biosamples.xlsm). En esta tabla, se deben agregar los códigos de acceso de los *BioSamples (SAMN#)* a la columna biosample_accession para ligar los archivos de las nuevas secuencias a los *BioSamples* preexistentes, y así incluirlos en el nuevo *BioProject*. *Esta tabla contiene Macros de Excel, y para que funcionen, deben ser habilitados manualmente. Para ello, antes de abrir la tabla, abra las **Propiedades** del archivo, y en la pestaña **General**, en la sección **Seguridad**, marque la casilla **Desbloquear**.
 
@@ -332,7 +332,7 @@ Si, por otra parte, quiere depositar secuencias a *BioSamples* preexistentes, [e
 >#### Paso 7. Files <a name="files"></a>
 <br />
 
-En este paso va a subir los archivos especificados en el [**documento de excel del SRA Metadata**](#metadata). Los archivos pueden comprimirse utilizando gzip or bzip2 y pueden depositarse como archivos *tar*, pero comprimir los archivos no es obligatorio. Subir archivos con formato zip no se permite. Si sube una carpeta comprimida *tar*, debe especificar el nombre de cada archivo dentro de la carpeta, no el nombre del folder.
+En este paso va a subir los archivos especificados en el [**documento de Excel del SRA Metadata**](#metadata). Los archivos pueden comprimirse utilizando gzip or bzip2 y pueden depositarse como archivos *tar*, pero comprimir los archivos no es obligatorio. Subir archivos con formato zip no se permite. Si sube una carpeta comprimida *tar*, debe especificar el nombre de cada archivo dentro de la carpeta, no el nombre del folder.
 
 <br />
 
@@ -357,7 +357,7 @@ No olvide hacer click en ***Continue*** para guardar su proceso. Si no lo hace y
 
 **Problema**
 
-Ha subido archivos que no están indicados en su excel *SRA Metadata*. 
+Ha subido archivos que no están indicados en su Excel *SRA Metadata*. 
 <br />
 
 **Solución**
@@ -377,7 +377,7 @@ El programa no encuentra todos los archivos cuyos nombres han sido incluídos en
 
 **Solución**
 
-Suba los archivos que están reportados como perdidos. Además, revise que los nombres de los archivos (*filenames*) , incluídas las extensiones (.fq, .fastq, .sff, etc.), que están en su tabla de metadatos corresponden a las de los archivos que quiere subir. Si el problema yace en el nombre de los archivos, regrese a la [pestaña de *SRA Metadata*](#metadata), borre su archivo de texto y suba una nueva versión en que haya corregido los nombres de los archivos.
+Suba los archivos que están reportados como perdidos. Además, revise que los nombres de los archivos (*filenames*) , incluidas las extensiones (.fq, .fastq, .sff, etc.), que están en su tabla de metadatos corresponden a las de los archivos que quiere subir. Si el problema yace en el nombre de los archivos, regrese a la [pestaña de *SRA Metadata*](#metadata), borre su archivo de texto y suba una nueva versión en que haya corregido los nombres de los archivos.
 
 <br />
 
@@ -589,7 +589,7 @@ ____
 <br />
 
 ____
-4. Aparecerá una versión resumida de los metadatos, así como todos los archivos correspondientes al código de acceso de interés. Para accesar la opción de descarga de los archivos, desplácese hacia la derecha en la sección que tiene la lista de archivos.
+4. Aparecerá una versión resumida de los metadatos, así como todos los archivos correspondientes al código de acceso de interés. Para accedar la opción de descarga de los archivos, desplácese hacia la derecha en la sección que tiene la lista de archivos.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/dowload-ebi.png">
 <br />
