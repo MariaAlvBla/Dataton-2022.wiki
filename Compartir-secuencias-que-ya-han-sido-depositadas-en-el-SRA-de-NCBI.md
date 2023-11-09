@@ -121,14 +121,14 @@ ____
 <br />
 
 ____
-2. En la información de acceso público del *Experiment* haga click en ***All Runs*** para, ya sea, el *BioProject* (A) o el *BioSample* (B) de su interés. Aún si selecciona un *Run* específico del BiopProject o BioSample, la tabla resumen incluirá la información tanto del *Experiment* seleccionado como de todos los otros *Experiments* incluídos en el mismo *BioProject* o *BioSample*.
+2. En la información de acceso público del *Experiment* haga click en ***All Runs*** para, ya sea, el *BioProject* (A) o el *BioSample* (B) de su interés. Aún si selecciona un *Run* específico del BiopProject o BioSample, la tabla resumen incluirá la información tanto del *Experiment* seleccionado como de todos los otros *Experiments* incluidos en el mismo *BioProject* o *BioSample*.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/all-runs.png" width=80% height=80%>
 <br />
 <br />
 
 ____
-3. Para descargar **todos** los *Runs* incluídos en un *BioProject* o *BioSample*, haga click en ***Metadata*** en la opción ***Total***.
+3. Para descargar **todos** los *Runs* incluidos en un *BioProject* o *BioSample*, haga click en ***Metadata*** en la opción ***Total***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/Sharing%20already%20uploaded%20data%20images/download-all-metadata.png" width=90% height=90%>
 <br />
