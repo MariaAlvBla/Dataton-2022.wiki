@@ -1,6 +1,6 @@
 <br />
 
-Este instructivo provee una guía paso a paso para depositar datos de secuenciación masiva del gen 16S en el *National Center for Biotechnology Information* (NCBI).
+Este instructivo provee una guía paso a paso para depositar datos de secuenciación masiva del gen 16S rRNA y las regiones ITS en el *National Center for Biotechnology Information* (NCBI).
 <br />
 <br />
 <br />
@@ -63,6 +63,7 @@ ____
 >## Cómo acceder al *Sequence Read Archive* (SRA) <a name="accessingsra"></a>
 <br />
 
+Se 
 Para acceder al Sequence Read Archive (SRA) siga estos pasos:
 <br />
 <br />
@@ -79,14 +80,16 @@ ____
 <br />
 
 ____
-3. Aparecerá la página principal del *Submission Portal*. Por motivo del Datatón, ***escriba 16S rRNA*** en la barra de búsqueda y haga ***click en SRA***. 
+3. Aparecerá la página principal del *Submission Portal*. Por motivo del Datatón, ***escriba 16S rRNA*** en la barra de búsqueda y haga ***click en SRA***.
+<br />
+**Escriba 16S rRNA aún si está depositando datos de secuenciación masiva de ITS, ya que si escribe ITS lo va a dirigir al GenBank, el cual no es un portal adecuado para depositar secuencias no ensambladas**
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/portal-submit.png">
 <br /> 
 <br />
 
 ____
-4. Aparecerá un página con información acerca del *Sequence Read Archive* (SRA). El SRA se especializa en datos de secuencia de alto rendimiento, incluyendo las secuencias del 16S rRNA. Haga click en ***Submit***.
+4. Aparecerá un página con información acerca del *Sequence Read Archive* (SRA). Haga click en ***Submit***.
 <br />
 <img src="https://github.com/MariaAlvBla/NCBI-Tutorial/blob/main/First%20time%20upload%20images/sra-submit.png">
 <br />
