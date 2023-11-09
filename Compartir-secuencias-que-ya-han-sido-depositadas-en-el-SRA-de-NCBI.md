@@ -176,7 +176,7 @@ Si en cambio, selecciona las opciones de separación correctas, que dependerá d
 
 >### Completar la tabla personalizada <a name="filling"></a>
 <br />
-Ahora puede descargar y abir la siguiente tabla personalizada:
+Ahora puede descargar y abrir la siguiente tabla personalizada:
 
 <br />
 <br />
