@@ -1,4 +1,4 @@
-# Datatón: un evento dedicado al archivado y reanálisis de datos de microbiotas #
+# Datatón: un evento dedicado al archivado y re-análisis de datos de microbiotas #
 <br />
 
 El Datatón es un evento centrado en la recolección y el archivado de datos de secuenciación masiva del gen 16S rRNA y las regiones ITS.
@@ -11,15 +11,15 @@ Su propósito es:
 1. Facilitar la adecuada deposición y almacenamiento de datos y metadatos de secuenciación masiva del
 gen 16S rRNA y las regiones ITS en el "Sequence Read Archives (SRA)" del National Center for Biotechnology Information (NCBI).
 
-2. La creación de bases de datos locales de microbiotas para su reuso a escala global. 
+2. La creación de bases de datos locales de microbiotas para su reutilización a escala global. 
 
 <br />
 
 Para facilitar el intercambio de datos, hemos creado dos tutoriales: 
 <br />
 
-* [Cómo generar tablas de metadatos compatibles, cuando las secuencias ya han sido sido depositadas en el portal de NCBI,
-pero que se van a incluír en la base de datos colaborativa](https://github.com/MariaAlvBla/Dataton-2022/wiki/Compartir-secuencias-que-ya-han-sido-depositadas-en-el-SRA-de-NCBI).
+* [Cómo generar tablas de metadatos compatibles, cuando las secuencias ya han sido depositadas en el portal de NCBI,
+pero que se van a incluir en la base de datos colaborativa](https://github.com/MariaAlvBla/Dataton-2022/wiki/Compartir-secuencias-que-ya-han-sido-depositadas-en-el-SRA-de-NCBI).
 
 * [Cómo depositar secuencias al Portal de NCBI](https://github.com/MariaAlvBla/Dataton-2022/wiki/Depositar-datos-de-secuenciaci%C3%B3n-masiva-del-gen-16S-rRNA-al-SRA-de-NCBI).
 
